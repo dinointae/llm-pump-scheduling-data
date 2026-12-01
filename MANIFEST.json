@@ -1,0 +1,4562 @@
+{
+  "series_id": "V4-INSTRUMENTED-20261020",
+  "assembled_date": "2026-11-11",
+  "manifest_kind": "RETROSPECTIVE_ASSEMBLY_OF_RETAINED_RECORDS",
+  "execution_git_commit": null,
+  "code_version_authority": "SHA256 of retained source snapshots; execution git commit not recorded",
+  "orchestration": "Direct node calls in run_days.py; not LangGraph runtime",
+  "counts": {
+    "days": 84,
+    "candidates": 543,
+    "baselines": 84,
+    "arm_selections": 168,
+    "retained_llm_calls": 290
+  },
+  "runs": [
+    {
+      "run_id": "722fb61954db",
+      "source_file": "sources/checkpoint_primary_live.json",
+      "days": 20,
+      "retained_metadata": null,
+      "metadata_status": "NOT_RETAINED_CALL_LOG_ID_ONLY",
+      "execution_git_commit": null
+    },
+    {
+      "run_id": "deefa28a47e6",
+      "source_file": "sources/results_primary_p1.json",
+      "days": 22,
+      "retained_metadata": {
+        "series_id": "V4-INSTRUMENTED-20261020",
+        "stage": "adhoc",
+        "mode": "live",
+        "run_id": "deefa28a47e6",
+        "started_utc": "2026-10-20T08:08:54Z",
+        "n_dates": 22,
+        "model_requested": "gemini-3.1-flash-lite",
+        "profile": ".env.gemini",
+        "provider_host": null,
+        "inference_settings_explicit": {
+          "temperature": 0.0,
+          "timeout_s": 60.0,
+          "max_retries": 0,
+          "max_tokens": "not explicitly set",
+          "top_p": "not explicitly set",
+          "seed": "not explicitly set",
+          "reasoning_effort": "not explicitly set",
+          "response_format": "not explicitly set"
+        },
+        "max_calls_total": 110,
+        "seed": 42,
+        "init_level_m": 3.0,
+        "tank_area_m2": 5999.468074633893,
+        "env": {
+          "python": "3.11.15",
+          "numpy": "2.4.6",
+          "torch": "2.6.0+cu124",
+          "wntr": "1.4.0",
+          "torch_device": "cuda",
+          "cuda_available": true
+        },
+        "input_sha256": {
+          "code_runtime_2026-07/nodes.py": "5bd2499e22a97e3057df9d4c488176ec2df80f43ccc4f384b1ce613d0759886d",
+          "code_runtime_2026-07/pareto.py": "ff6a2bfc303f1c410bd030f27a38bb9427fd06aaa9c354d80fd44879eb0ac28b",
+          "code_runtime_2026-07/sim.py": "6679a486855c66ff16015a0e6ab58f7119946033deabc184a9c3377ddb9ead37",
+          "code_runtime_2026-07/llm.py": "fd709bf220d69f077519845d3072a9ff78df84231bd8c9023f2f8b590728a999",
+          "code_runtime_2026-07/_parent_modules/wecci.py": "a7e18c8461df85a8a9a097b7c7daf765431db43d3e7632a5ad04c33237a5c91c",
+          "code_runtime_2026-07/_parent_modules/config_C_Reservoir_v2.py": "b883e3cbf0fc9d5f612e076f7a54caa7a94f27f48de25070e58b522b11291685",
+          "surrogate_v2/optimizer_v3.py": "7cbc83495a5949ea02abd00dc89332a89d2b6fe661e3e3ec68607854bf3c39c5",
+          "surrogate_v2/optimizer_pso.py": "e10a5ac4fdcbeaea0d7a75d29786ab75825b6437debe27555806380681387dab",
+          "surrogate_v2/optimizer_de.py": "a78bf5eb29a00518a346e39d438fdec906f6567f22536a93f635847634c4c9d9",
+          "surrogate_v2/optimizer_nsga2.py": "4d2af8f33c98abb2538d45a345c6cd2a76a6932530ab399df6df7cc0aa95f748",
+          "surrogate_v2/model_best.pt": "99e6d038cc23a776c76b04b555e7b95406c153045120c7d842e191638dd316e2",
+          "surrogate_v2/scaler_x.pkl": "67c8d23d52aefdc7923e65e09640e29b0486274a7a361ed7a1c34e1a020a9a1a",
+          "surrogate_v2/scaler_y.pkl": "d23fb5448965476ec1f3739cdfadf1fa02b7b0af26daafb2115c3a8ebbabe2a8",
+          "model_inp_runtime/B_DWTP_C_Reservoir.inp": "0c7fb4d134bc60200d48c115349005876775a1956cddd9346ed282a7bb0efb0a",
+          "data_inputs/pump_schedule_2020.csv": "59826ae1bff36f11462732440d976ba0f456f91537ae6ed315e3eadfb9ac4648",
+          "data_inputs/multiflier_3yr.csv": "a09b54a0101e5254a11cb0e4b39dac5a621d41c0a8697a71576cafdae2aab098"
+        },
+        "policy": "Original v4 policy retained: the full front is stored but not offered in the selection menu.",
+        "finished_utc": "2026-10-20T09:14:32Z",
+        "n_calls": 88,
+        "n_done": 22,
+        "n_failed": 0
+      },
+      "metadata_status": "RETAINED",
+      "execution_git_commit": null
+    },
+    {
+      "run_id": "5eedea68472f",
+      "source_file": "sources/results_primary_p2.json",
+      "days": 22,
+      "retained_metadata": {
+        "series_id": "V4-INSTRUMENTED-20261020",
+        "stage": "adhoc",
+        "mode": "live",
+        "run_id": "5eedea68472f",
+        "started_utc": "2026-10-20T08:08:54Z",
+        "n_dates": 22,
+        "model_requested": "gemini-3.1-flash-lite",
+        "profile": ".env.gemini",
+        "provider_host": null,
+        "inference_settings_explicit": {
+          "temperature": 0.0,
+          "timeout_s": 60.0,
+          "max_retries": 0,
+          "max_tokens": "not explicitly set",
+          "top_p": "not explicitly set",
+          "seed": "not explicitly set",
+          "reasoning_effort": "not explicitly set",
+          "response_format": "not explicitly set"
+        },
+        "max_calls_total": 110,
+        "seed": 42,
+        "init_level_m": 3.0,
+        "tank_area_m2": 5999.468074633893,
+        "env": {
+          "python": "3.11.15",
+          "numpy": "2.4.6",
+          "torch": "2.6.0+cu124",
+          "wntr": "1.4.0",
+          "torch_device": "cuda",
+          "cuda_available": true
+        },
+        "input_sha256": {
+          "code_runtime_2026-07/nodes.py": "5bd2499e22a97e3057df9d4c488176ec2df80f43ccc4f384b1ce613d0759886d",
+          "code_runtime_2026-07/pareto.py": "ff6a2bfc303f1c410bd030f27a38bb9427fd06aaa9c354d80fd44879eb0ac28b",
+          "code_runtime_2026-07/sim.py": "6679a486855c66ff16015a0e6ab58f7119946033deabc184a9c3377ddb9ead37",
+          "code_runtime_2026-07/llm.py": "fd709bf220d69f077519845d3072a9ff78df84231bd8c9023f2f8b590728a999",
+          "code_runtime_2026-07/_parent_modules/wecci.py": "a7e18c8461df85a8a9a097b7c7daf765431db43d3e7632a5ad04c33237a5c91c",
+          "code_runtime_2026-07/_parent_modules/config_C_Reservoir_v2.py": "b883e3cbf0fc9d5f612e076f7a54caa7a94f27f48de25070e58b522b11291685",
+          "surrogate_v2/optimizer_v3.py": "7cbc83495a5949ea02abd00dc89332a89d2b6fe661e3e3ec68607854bf3c39c5",
+          "surrogate_v2/optimizer_pso.py": "e10a5ac4fdcbeaea0d7a75d29786ab75825b6437debe27555806380681387dab",
+          "surrogate_v2/optimizer_de.py": "a78bf5eb29a00518a346e39d438fdec906f6567f22536a93f635847634c4c9d9",
+          "surrogate_v2/optimizer_nsga2.py": "4d2af8f33c98abb2538d45a345c6cd2a76a6932530ab399df6df7cc0aa95f748",
+          "surrogate_v2/model_best.pt": "99e6d038cc23a776c76b04b555e7b95406c153045120c7d842e191638dd316e2",
+          "surrogate_v2/scaler_x.pkl": "67c8d23d52aefdc7923e65e09640e29b0486274a7a361ed7a1c34e1a020a9a1a",
+          "surrogate_v2/scaler_y.pkl": "d23fb5448965476ec1f3739cdfadf1fa02b7b0af26daafb2115c3a8ebbabe2a8",
+          "model_inp_runtime/B_DWTP_C_Reservoir.inp": "0c7fb4d134bc60200d48c115349005876775a1956cddd9346ed282a7bb0efb0a",
+          "data_inputs/pump_schedule_2020.csv": "59826ae1bff36f11462732440d976ba0f456f91537ae6ed315e3eadfb9ac4648",
+          "data_inputs/multiflier_3yr.csv": "a09b54a0101e5254a11cb0e4b39dac5a621d41c0a8697a71576cafdae2aab098"
+        },
+        "policy": "Original v4 policy retained: the full front is stored but not offered in the selection menu.",
+        "finished_utc": "2026-10-20T09:13:00Z",
+        "n_calls": 64,
+        "n_done": 22,
+        "n_failed": 0
+      },
+      "metadata_status": "RETAINED",
+      "execution_git_commit": null
+    },
+    {
+      "run_id": "1082948b63b3",
+      "source_file": "sources/results_primary_p3.json",
+      "days": 20,
+      "retained_metadata": {
+        "series_id": "V4-INSTRUMENTED-20261020",
+        "stage": "adhoc",
+        "mode": "live",
+        "run_id": "1082948b63b3",
+        "started_utc": "2026-10-20T08:08:54Z",
+        "n_dates": 20,
+        "model_requested": "gemini-3.1-flash-lite",
+        "profile": ".env.gemini",
+        "provider_host": null,
+        "inference_settings_explicit": {
+          "temperature": 0.0,
+          "timeout_s": 60.0,
+          "max_retries": 0,
+          "max_tokens": "not explicitly set",
+          "top_p": "not explicitly set",
+          "seed": "not explicitly set",
+          "reasoning_effort": "not explicitly set",
+          "response_format": "not explicitly set"
+        },
+        "max_calls_total": 110,
+        "seed": 42,
+        "init_level_m": 3.0,
+        "tank_area_m2": 5999.468074633893,
+        "env": {
+          "python": "3.11.15",
+          "numpy": "2.4.6",
+          "torch": "2.6.0+cu124",
+          "wntr": "1.4.0",
+          "torch_device": "cuda",
+          "cuda_available": true
+        },
+        "input_sha256": {
+          "code_runtime_2026-07/nodes.py": "5bd2499e22a97e3057df9d4c488176ec2df80f43ccc4f384b1ce613d0759886d",
+          "code_runtime_2026-07/pareto.py": "ff6a2bfc303f1c410bd030f27a38bb9427fd06aaa9c354d80fd44879eb0ac28b",
+          "code_runtime_2026-07/sim.py": "6679a486855c66ff16015a0e6ab58f7119946033deabc184a9c3377ddb9ead37",
+          "code_runtime_2026-07/llm.py": "fd709bf220d69f077519845d3072a9ff78df84231bd8c9023f2f8b590728a999",
+          "code_runtime_2026-07/_parent_modules/wecci.py": "a7e18c8461df85a8a9a097b7c7daf765431db43d3e7632a5ad04c33237a5c91c",
+          "code_runtime_2026-07/_parent_modules/config_C_Reservoir_v2.py": "b883e3cbf0fc9d5f612e076f7a54caa7a94f27f48de25070e58b522b11291685",
+          "surrogate_v2/optimizer_v3.py": "7cbc83495a5949ea02abd00dc89332a89d2b6fe661e3e3ec68607854bf3c39c5",
+          "surrogate_v2/optimizer_pso.py": "e10a5ac4fdcbeaea0d7a75d29786ab75825b6437debe27555806380681387dab",
+          "surrogate_v2/optimizer_de.py": "a78bf5eb29a00518a346e39d438fdec906f6567f22536a93f635847634c4c9d9",
+          "surrogate_v2/optimizer_nsga2.py": "4d2af8f33c98abb2538d45a345c6cd2a76a6932530ab399df6df7cc0aa95f748",
+          "surrogate_v2/model_best.pt": "99e6d038cc23a776c76b04b555e7b95406c153045120c7d842e191638dd316e2",
+          "surrogate_v2/scaler_x.pkl": "67c8d23d52aefdc7923e65e09640e29b0486274a7a361ed7a1c34e1a020a9a1a",
+          "surrogate_v2/scaler_y.pkl": "d23fb5448965476ec1f3739cdfadf1fa02b7b0af26daafb2115c3a8ebbabe2a8",
+          "model_inp_runtime/B_DWTP_C_Reservoir.inp": "0c7fb4d134bc60200d48c115349005876775a1956cddd9346ed282a7bb0efb0a",
+          "data_inputs/pump_schedule_2020.csv": "59826ae1bff36f11462732440d976ba0f456f91537ae6ed315e3eadfb9ac4648",
+          "data_inputs/multiflier_3yr.csv": "a09b54a0101e5254a11cb0e4b39dac5a621d41c0a8697a71576cafdae2aab098"
+        },
+        "policy": "Original v4 policy retained: the full front is stored but not offered in the selection menu.",
+        "finished_utc": "2026-10-20T09:09:51Z",
+        "n_calls": 69,
+        "n_done": 20,
+        "n_failed": 0
+      },
+      "metadata_status": "RETAINED",
+      "execution_git_commit": null
+    }
+  ],
+  "audit_archive": "Q1_84day_data_20261111.zip",
+  "audit_archive_sha256": "5827633cbfd088ac8ee1e19d169372c429a8dd3fd31206fd698aae4b6e311d53",
+  "reference_scope": "sources/ paths and historical JSON pointers refer to the retained full audit archive, not files attached in this compact submission.",
+  "retained_source_checksums": [
+    {
+      "repository_source": "06_revision/v4_instrumented_20261020/results_primary_merged.json",
+      "package_path": "sources/results_primary_merged.json",
+      "sha256": "c599ac3c4e8c9b9f8c9fb4c9dc3141f8e12dafbe876d6ca63af8843daa1827f7",
+      "frozen_sha256": "c599ac3c4e8c9b9f8c9fb4c9dc3141f8e12dafbe876d6ca63af8843daa1827f7",
+      "freeze_comparison": "PASS"
+    },
+    {
+      "repository_source": "06_revision/v4_instrumented_20261020/checkpoint_primary_live.json",
+      "package_path": "sources/checkpoint_primary_live.json",
+      "sha256": "83484bc42eb7af6438376d966243e9e3920baa0b141e23e14049c92effa3fb78",
+      "frozen_sha256": "83484bc42eb7af6438376d966243e9e3920baa0b141e23e14049c92effa3fb78",
+      "freeze_comparison": "PASS"
+    },
+    {
+      "repository_source": "06_revision/v4_instrumented_20261020/results_primary_p1.json",
+      "package_path": "sources/results_primary_p1.json",
+      "sha256": "00478a660e88a7caf01e577f8cf87a4059b6b1ee1a375672b7b85aaabcb05938",
+      "frozen_sha256": "00478a660e88a7caf01e577f8cf87a4059b6b1ee1a375672b7b85aaabcb05938",
+      "freeze_comparison": "PASS"
+    },
+    {
+      "repository_source": "06_revision/v4_instrumented_20261020/results_primary_p2.json",
+      "package_path": "sources/results_primary_p2.json",
+      "sha256": "a2367ca93fbabdf2863f621a950db7b1432a5977e8e96d886b7900c40285a5d3",
+      "frozen_sha256": "a2367ca93fbabdf2863f621a950db7b1432a5977e8e96d886b7900c40285a5d3",
+      "freeze_comparison": "PASS"
+    },
+    {
+      "repository_source": "06_revision/v4_instrumented_20261020/results_primary_p3.json",
+      "package_path": "sources/results_primary_p3.json",
+      "sha256": "9af99fd08c435b37d7cd788102a31b4afaf61466c67bb4fd232dd197e1ff4576",
+      "frozen_sha256": "9af99fd08c435b37d7cd788102a31b4afaf61466c67bb4fd232dd197e1ff4576",
+      "freeze_comparison": "PASS"
+    },
+    {
+      "repository_source": "06_revision/v4_instrumented_20261020/calls_primary_merged.jsonl",
+      "package_path": "sources/calls_primary_merged.jsonl",
+      "sha256": "3fd9bcc241a89f21b2ccb4b0a67a2e0ccf6abb84449a96e514d29407db65363e",
+      "frozen_sha256": "3fd9bcc241a89f21b2ccb4b0a67a2e0ccf6abb84449a96e514d29407db65363e",
+      "freeze_comparison": "PASS"
+    },
+    {
+      "repository_source": "06_revision/v4_instrumented_20261020/date_list.json",
+      "package_path": "sources/date_list.json",
+      "sha256": "84e7bced1055c88f8afc14f687fee0f24e328d4b7d5003ecffa7ec90cdba038b",
+      "frozen_sha256": "84e7bced1055c88f8afc14f687fee0f24e328d4b7d5003ecffa7ec90cdba038b",
+      "freeze_comparison": "PASS"
+    },
+    {
+      "repository_source": "06_revision/v4_instrumented_20261020/ANALYSIS_INPUT_FREEZE.json",
+      "package_path": "sources/ANALYSIS_INPUT_FREEZE.json",
+      "sha256": "2ea911c7301023ffcbdd032835915c1b845854fdf93796324ff4a448e2ef113d",
+      "frozen_sha256": null,
+      "freeze_comparison": "NO_FROZEN_REF"
+    },
+    {
+      "repository_source": "06_revision/v4_instrumented_20261020/run_days.py",
+      "package_path": "sources/run_days.py",
+      "sha256": "c9013e7bcc6727e23c3bde0f6a346dd07ed96f7e7948221427779888f1c0ec4c",
+      "frozen_sha256": null,
+      "freeze_comparison": "NO_FROZEN_REF"
+    },
+    {
+      "repository_source": "06_revision/v4_instrumented_20261020/harness.py",
+      "package_path": "sources/harness.py",
+      "sha256": "e6cd2e50e4ecf011ca528a906851d9285cd55f4525ff67fb94a6054269b0132d",
+      "frozen_sha256": null,
+      "freeze_comparison": "NO_FROZEN_REF"
+    },
+    {
+      "repository_source": "06_revision/v4_instrumented_20261020/instrumented_llm.py",
+      "package_path": "sources/instrumented_llm.py",
+      "sha256": "c057f460edea004005b5bd0945d2deeba03634b088f513d7ef7b1f4647fbb55b",
+      "frozen_sha256": null,
+      "freeze_comparison": "NO_FROZEN_REF"
+    },
+    {
+      "repository_source": "06_revision/verify/q4_pumping_balance/replay_results.json",
+      "package_path": "sources/q4_pumping_balance/replay_results.json",
+      "sha256": "f3f95caa36ca3a9b16add5152fcd1c5d8ec85cd8eadfd50ea14289a8e9750fb0",
+      "frozen_sha256": null,
+      "freeze_comparison": "NO_FROZEN_REF"
+    },
+    {
+      "repository_source": "06_revision/verify/q4_pumping_balance/internal_events.zip",
+      "package_path": "sources/q4_pumping_balance/internal_events.zip",
+      "sha256": "0ef0ef4d46ece0c847d291003f8880168f809605850f024ada7994bb4d11b7a1",
+      "frozen_sha256": null,
+      "freeze_comparison": "NO_FROZEN_REF"
+    },
+    {
+      "repository_source": "06_revision/reviewer_deliverables_20261110/results/records_summary.json",
+      "package_path": "sources/results/records_summary.json",
+      "sha256": "81be354bedcee128652faa8ce86fc3403da7544f76151720720761a800e176e4",
+      "frozen_sha256": null,
+      "freeze_comparison": "NO_FROZEN_REF"
+    },
+    {
+      "repository_source": "06_revision/verify/q4_pumping_balance/run.py",
+      "package_path": "sources/q4_pumping_balance/run.py",
+      "sha256": "08b5d5d181fbc9cb2269edfe1bb5d7d5cf8172c2fb763159170f4f6fae06b70b",
+      "frozen_sha256": null,
+      "freeze_comparison": "NO_FROZEN_REF"
+    },
+    {
+      "repository_source": "06_revision/verify/q4_pumping_balance/summarize.py",
+      "package_path": "sources/q4_pumping_balance/summarize.py",
+      "sha256": "283f8bbb32101820945d83d3d2f053ce3b848e42ed784f28e6881702557b43c4",
+      "frozen_sha256": null,
+      "freeze_comparison": "NO_FROZEN_REF"
+    },
+    {
+      "repository_source": "06_revision/verify/q4_pumping_balance/verify.py",
+      "package_path": "sources/q4_pumping_balance/verify.py",
+      "sha256": "fdba1f31c09916a785a8be836f873c29266208a8736d5fd5f3b18adbd1a18b51",
+      "frozen_sha256": null,
+      "freeze_comparison": "NO_FROZEN_REF"
+    },
+    {
+      "repository_source": "06_revision/verify/q4_pumping_balance/PROTOCOL.md",
+      "package_path": "sources/q4_pumping_balance/PROTOCOL.md",
+      "sha256": "b888071fc729c4a9b774ee28808938c912e77229673d1f376156eca038e488af",
+      "frozen_sha256": null,
+      "freeze_comparison": "NO_FROZEN_REF"
+    },
+    {
+      "repository_source": "06_revision/verify/q4_pumping_balance/VALIDATION.json",
+      "package_path": "sources/q4_pumping_balance/VALIDATION.json",
+      "sha256": "09551456c8d8f4aa4e1ca7b47cd1fc0ced82f2421f4f3610cae0967d0078669a",
+      "frozen_sha256": null,
+      "freeze_comparison": "NO_FROZEN_REF"
+    },
+    {
+      "repository_source": "06_revision/verify/q4_pumping_balance/summary.json",
+      "package_path": "sources/q4_pumping_balance/summary.json",
+      "sha256": "433a44cdfff1aeac07a2c6436456e7d46396887261f25b20657ead0a93367f2a",
+      "frozen_sha256": null,
+      "freeze_comparison": "NO_FROZEN_REF"
+    },
+    {
+      "repository_source": "06_revision/reviewer_deliverables_20261110/build_records.py",
+      "package_path": "sources/reviewer_deliverables_20261110/build_records.py",
+      "sha256": "77ce4f91ba558398ee96d4dc7a5318eb3b7933fe6e1faa2b299a190faa888e72",
+      "frozen_sha256": null,
+      "freeze_comparison": "NO_FROZEN_REF"
+    },
+    {
+      "repository_source": "04_data_and_models/revision_evidence/code_runtime_2026-07/nodes.py",
+      "package_path": "sources/runtime/code_runtime_2026-07/nodes.py",
+      "sha256": "5bd2499e22a97e3057df9d4c488176ec2df80f43ccc4f384b1ce613d0759886d",
+      "frozen_sha256": "5bd2499e22a97e3057df9d4c488176ec2df80f43ccc4f384b1ce613d0759886d",
+      "freeze_comparison": "PASS"
+    },
+    {
+      "repository_source": "04_data_and_models/revision_evidence/code_runtime_2026-07/pareto.py",
+      "package_path": "sources/runtime/code_runtime_2026-07/pareto.py",
+      "sha256": "ff6a2bfc303f1c410bd030f27a38bb9427fd06aaa9c354d80fd44879eb0ac28b",
+      "frozen_sha256": "ff6a2bfc303f1c410bd030f27a38bb9427fd06aaa9c354d80fd44879eb0ac28b",
+      "freeze_comparison": "PASS"
+    },
+    {
+      "repository_source": "04_data_and_models/revision_evidence/code_runtime_2026-07/sim.py",
+      "package_path": "sources/runtime/code_runtime_2026-07/sim.py",
+      "sha256": "6679a486855c66ff16015a0e6ab58f7119946033deabc184a9c3377ddb9ead37",
+      "frozen_sha256": "6679a486855c66ff16015a0e6ab58f7119946033deabc184a9c3377ddb9ead37",
+      "freeze_comparison": "PASS"
+    },
+    {
+      "repository_source": "04_data_and_models/revision_evidence/code_runtime_2026-07/llm.py",
+      "package_path": "sources/runtime/code_runtime_2026-07/llm.py",
+      "sha256": "fd709bf220d69f077519845d3072a9ff78df84231bd8c9023f2f8b590728a999",
+      "frozen_sha256": "fd709bf220d69f077519845d3072a9ff78df84231bd8c9023f2f8b590728a999",
+      "freeze_comparison": "PASS"
+    },
+    {
+      "repository_source": "04_data_and_models/revision_evidence/code_runtime_2026-07/state.py",
+      "package_path": "sources/runtime/code_runtime_2026-07/state.py",
+      "sha256": "e5fdb8d76379674d6aa4fb064676688be973a9e050a0c917c8daa96b1d156614",
+      "frozen_sha256": null,
+      "freeze_comparison": "NO_FROZEN_REF"
+    },
+    {
+      "repository_source": "04_data_and_models/revision_evidence/code_runtime_2026-07/config_paths.py",
+      "package_path": "sources/runtime/code_runtime_2026-07/config_paths.py",
+      "sha256": "656b1ed04c1fee985950de2e3744398ea6f5515871d3795d6771b829749c5213",
+      "frozen_sha256": null,
+      "freeze_comparison": "NO_FROZEN_REF"
+    },
+    {
+      "repository_source": "04_data_and_models/revision_evidence/code_runtime_2026-07/_parent_modules/wecci.py",
+      "package_path": "sources/runtime/code_runtime_2026-07/_parent_modules/wecci.py",
+      "sha256": "a7e18c8461df85a8a9a097b7c7daf765431db43d3e7632a5ad04c33237a5c91c",
+      "frozen_sha256": "a7e18c8461df85a8a9a097b7c7daf765431db43d3e7632a5ad04c33237a5c91c",
+      "freeze_comparison": "PASS"
+    },
+    {
+      "repository_source": "04_data_and_models/revision_evidence/code_runtime_2026-07/_parent_modules/config_C_Reservoir_v2.py",
+      "package_path": "sources/runtime/code_runtime_2026-07/_parent_modules/config_C_Reservoir_v2.py",
+      "sha256": "b883e3cbf0fc9d5f612e076f7a54caa7a94f27f48de25070e58b522b11291685",
+      "frozen_sha256": "b883e3cbf0fc9d5f612e076f7a54caa7a94f27f48de25070e58b522b11291685",
+      "freeze_comparison": "PASS"
+    },
+    {
+      "repository_source": "04_data_and_models/revision_evidence/surrogate_v2/optimizer_v3.py",
+      "package_path": "sources/runtime/surrogate_v2/optimizer_v3.py",
+      "sha256": "7cbc83495a5949ea02abd00dc89332a89d2b6fe661e3e3ec68607854bf3c39c5",
+      "frozen_sha256": "7cbc83495a5949ea02abd00dc89332a89d2b6fe661e3e3ec68607854bf3c39c5",
+      "freeze_comparison": "PASS"
+    },
+    {
+      "repository_source": "04_data_and_models/revision_evidence/surrogate_v2/optimizer_pso.py",
+      "package_path": "sources/runtime/surrogate_v2/optimizer_pso.py",
+      "sha256": "e10a5ac4fdcbeaea0d7a75d29786ab75825b6437debe27555806380681387dab",
+      "frozen_sha256": "e10a5ac4fdcbeaea0d7a75d29786ab75825b6437debe27555806380681387dab",
+      "freeze_comparison": "PASS"
+    },
+    {
+      "repository_source": "04_data_and_models/revision_evidence/surrogate_v2/optimizer_de.py",
+      "package_path": "sources/runtime/surrogate_v2/optimizer_de.py",
+      "sha256": "a78bf5eb29a00518a346e39d438fdec906f6567f22536a93f635847634c4c9d9",
+      "frozen_sha256": "a78bf5eb29a00518a346e39d438fdec906f6567f22536a93f635847634c4c9d9",
+      "freeze_comparison": "PASS"
+    },
+    {
+      "repository_source": "04_data_and_models/revision_evidence/surrogate_v2/optimizer_nsga2.py",
+      "package_path": "sources/runtime/surrogate_v2/optimizer_nsga2.py",
+      "sha256": "4d2af8f33c98abb2538d45a345c6cd2a76a6932530ab399df6df7cc0aa95f748",
+      "frozen_sha256": "4d2af8f33c98abb2538d45a345c6cd2a76a6932530ab399df6df7cc0aa95f748",
+      "freeze_comparison": "PASS"
+    },
+    {
+      "repository_source": "04_data_and_models/revision_evidence/surrogate_v2/model_best.pt",
+      "package_path": "sources/runtime/surrogate_v2/model_best.pt",
+      "sha256": "99e6d038cc23a776c76b04b555e7b95406c153045120c7d842e191638dd316e2",
+      "frozen_sha256": "99e6d038cc23a776c76b04b555e7b95406c153045120c7d842e191638dd316e2",
+      "freeze_comparison": "PASS"
+    },
+    {
+      "repository_source": "04_data_and_models/revision_evidence/surrogate_v2/scaler_x.pkl",
+      "package_path": "sources/runtime/surrogate_v2/scaler_x.pkl",
+      "sha256": "67c8d23d52aefdc7923e65e09640e29b0486274a7a361ed7a1c34e1a020a9a1a",
+      "frozen_sha256": "67c8d23d52aefdc7923e65e09640e29b0486274a7a361ed7a1c34e1a020a9a1a",
+      "freeze_comparison": "PASS"
+    },
+    {
+      "repository_source": "04_data_and_models/revision_evidence/surrogate_v2/scaler_y.pkl",
+      "package_path": "sources/runtime/surrogate_v2/scaler_y.pkl",
+      "sha256": "d23fb5448965476ec1f3739cdfadf1fa02b7b0af26daafb2115c3a8ebbabe2a8",
+      "frozen_sha256": "d23fb5448965476ec1f3739cdfadf1fa02b7b0af26daafb2115c3a8ebbabe2a8",
+      "freeze_comparison": "PASS"
+    },
+    {
+      "repository_source": "04_data_and_models/revision_evidence/model_inp_runtime/B_DWTP_C_Reservoir.inp",
+      "package_path": "sources/runtime/model_inp_runtime/B_DWTP_C_Reservoir.inp",
+      "sha256": "0c7fb4d134bc60200d48c115349005876775a1956cddd9346ed282a7bb0efb0a",
+      "frozen_sha256": "0c7fb4d134bc60200d48c115349005876775a1956cddd9346ed282a7bb0efb0a",
+      "freeze_comparison": "PASS"
+    },
+    {
+      "repository_source": "04_data_and_models/revision_evidence/data_inputs/pump_schedule_2020.csv",
+      "package_path": "sources/runtime/data_inputs/pump_schedule_2020.csv",
+      "sha256": "59826ae1bff36f11462732440d976ba0f456f91537ae6ed315e3eadfb9ac4648",
+      "frozen_sha256": "59826ae1bff36f11462732440d976ba0f456f91537ae6ed315e3eadfb9ac4648",
+      "freeze_comparison": "PASS"
+    },
+    {
+      "repository_source": "04_data_and_models/revision_evidence/data_inputs/multiflier_3yr.csv",
+      "package_path": "sources/runtime/data_inputs/multiflier_3yr.csv",
+      "sha256": "a09b54a0101e5254a11cb0e4b39dac5a621d41c0a8697a71576cafdae2aab098",
+      "frozen_sha256": "a09b54a0101e5254a11cb0e4b39dac5a621d41c0a8697a71576cafdae2aab098",
+      "freeze_comparison": "PASS"
+    }
+  ],
+  "processing_stages": [
+    {
+      "stage": "original_84day_experiment",
+      "metadata": "runs",
+      "new_execution_in_this_packaging_task": false
+    },
+    {
+      "stage": "Q4_posthoc_fixed_schedule_hydraulic_replay",
+      "recorded_metadata": {
+        "series_id": "V4-INSTRUMENTED-20261020",
+        "n_dates": 84,
+        "input_sha256": {
+          "merged": "c599ac3c4e8c9b9f8c9fb4c9dc3141f8e12dafbe876d6ca63af8843daa1827f7",
+          "paired": "17581bba457780a7e4d31ba4cb48e1e34aceb915dc911163a3031dff46faf571",
+          "freeze": "2ea911c7301023ffcbdd032835915c1b845854fdf93796324ff4a448e2ef113d",
+          "dn": "4a5ec98b741acbbd074505af174645d85f8bdf4800b9b3f5b8181381dbd5d0dc",
+          "inp": "0c7fb4d134bc60200d48c115349005876775a1956cddd9346ed282a7bb0efb0a",
+          "pump": "59826ae1bff36f11462732440d976ba0f456f91537ae6ed315e3eadfb9ac4648",
+          "demand": "a09b54a0101e5254a11cb0e4b39dac5a621d41c0a8697a71576cafdae2aab098",
+          "config": "b883e3cbf0fc9d5f612e076f7a54caa7a94f27f48de25070e58b522b11291685",
+          "sim": "6679a486855c66ff16015a0e6ab58f7119946033deabc184a9c3377ddb9ead37",
+          "protocol": "b888071fc729c4a9b774ee28808938c912e77229673d1f376156eca038e488af",
+          "script": "08b5d5d181fbc9cb2269edfe1bb5d7d5cf8172c2fb763159170f4f6fae06b70b"
+        },
+        "engine_sha256": {
+          ".venv\\Lib\\site-packages\\wntr\\epanet\\libepanet\\windows-x64\\epanet22.dll": "87fd7456a0b3ada99938e3e581b487248d9312f87a0e00eef56575169159e01d"
+        },
+        "python": "3.11.15 (main, May 10 2026, 19:31:25) [MSC v.1944 64 bit (AMD64)]",
+        "wntr": "1.4.0",
+        "numpy": "2.4.6",
+        "platform": "Windows-10-10.0.26100-SP0",
+        "runtime_s": 4.600719099980779,
+        "protocol": "PROTOCOL.md",
+        "n_hydraulic_replays": 168,
+        "n_optimizer_calls": 0,
+        "n_llm_calls": 0
+      },
+      "records": 168,
+      "source": "sources/q4_pumping_balance/replay_results.json",
+      "note": "Existing 168 EPANET replays, not executions performed by this packaging task. No separately recorded Q4 run_id is invented."
+    },
+    {
+      "stage": "SEC_and_daily_table_postprocessing",
+      "script": "sources/reviewer_deliverables_20261110/build_records.py",
+      "formula": "SEC_kwh_m3 = original energy_kwh / Q4 pumped_m3",
+      "coverage": "84 baseline plus 84 LLM-selected schedules",
+      "new_simulations_in_this_packaging_task": 0
+    }
+  ],
+  "execution_output_mapping": [
+    {
+      "date": "2020-01-12",
+      "run_id": "722fb61954db",
+      "daily_csv_data_row_1based": 1,
+      "baseline_jsonl_line_1based": 1,
+      "candidate_jsonl_lines_1based": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "selection_jsonl_lines_1based": [
+        1,
+        2
+      ],
+      "original_fragment_in_audit_archive": "sources/checkpoint_primary_live.json",
+      "original_fragment_json_pointer": "/rows/0",
+      "original_merged_json_pointer": "/rows/0"
+    },
+    {
+      "date": "2020-01-13",
+      "run_id": "722fb61954db",
+      "daily_csv_data_row_1based": 2,
+      "baseline_jsonl_line_1based": 2,
+      "candidate_jsonl_lines_1based": [
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "selection_jsonl_lines_1based": [
+        3,
+        4
+      ],
+      "original_fragment_in_audit_archive": "sources/checkpoint_primary_live.json",
+      "original_fragment_json_pointer": "/rows/1",
+      "original_merged_json_pointer": "/rows/1"
+    },
+    {
+      "date": "2020-01-14",
+      "run_id": "722fb61954db",
+      "daily_csv_data_row_1based": 3,
+      "baseline_jsonl_line_1based": 3,
+      "candidate_jsonl_lines_1based": [
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19
+      ],
+      "selection_jsonl_lines_1based": [
+        5,
+        6
+      ],
+      "original_fragment_in_audit_archive": "sources/checkpoint_primary_live.json",
+      "original_fragment_json_pointer": "/rows/2",
+      "original_merged_json_pointer": "/rows/2"
+    },
+    {
+      "date": "2020-01-15",
+      "run_id": "722fb61954db",
+      "daily_csv_data_row_1based": 4,
+      "baseline_jsonl_line_1based": 4,
+      "candidate_jsonl_lines_1based": [
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27
+      ],
+      "selection_jsonl_lines_1based": [
+        7,
+        8
+      ],
+      "original_fragment_in_audit_archive": "sources/checkpoint_primary_live.json",
+      "original_fragment_json_pointer": "/rows/3",
+      "original_merged_json_pointer": "/rows/3"
+    },
+    {
+      "date": "2020-01-16",
+      "run_id": "722fb61954db",
+      "daily_csv_data_row_1based": 5,
+      "baseline_jsonl_line_1based": 5,
+      "candidate_jsonl_lines_1based": [
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34
+      ],
+      "selection_jsonl_lines_1based": [
+        9,
+        10
+      ],
+      "original_fragment_in_audit_archive": "sources/checkpoint_primary_live.json",
+      "original_fragment_json_pointer": "/rows/4",
+      "original_merged_json_pointer": "/rows/4"
+    },
+    {
+      "date": "2020-01-17",
+      "run_id": "722fb61954db",
+      "daily_csv_data_row_1based": 6,
+      "baseline_jsonl_line_1based": 6,
+      "candidate_jsonl_lines_1based": [
+        35,
+        36,
+        37,
+        38,
+        39,
+        40,
+        41,
+        42
+      ],
+      "selection_jsonl_lines_1based": [
+        11,
+        12
+      ],
+      "original_fragment_in_audit_archive": "sources/checkpoint_primary_live.json",
+      "original_fragment_json_pointer": "/rows/5",
+      "original_merged_json_pointer": "/rows/5"
+    },
+    {
+      "date": "2020-01-18",
+      "run_id": "722fb61954db",
+      "daily_csv_data_row_1based": 7,
+      "baseline_jsonl_line_1based": 7,
+      "candidate_jsonl_lines_1based": [
+        43,
+        44,
+        45,
+        46,
+        47
+      ],
+      "selection_jsonl_lines_1based": [
+        13,
+        14
+      ],
+      "original_fragment_in_audit_archive": "sources/checkpoint_primary_live.json",
+      "original_fragment_json_pointer": "/rows/6",
+      "original_merged_json_pointer": "/rows/6"
+    },
+    {
+      "date": "2020-02-12",
+      "run_id": "722fb61954db",
+      "daily_csv_data_row_1based": 8,
+      "baseline_jsonl_line_1based": 8,
+      "candidate_jsonl_lines_1based": [
+        48,
+        49,
+        50,
+        51,
+        52,
+        53,
+        54,
+        55
+      ],
+      "selection_jsonl_lines_1based": [
+        15,
+        16
+      ],
+      "original_fragment_in_audit_archive": "sources/checkpoint_primary_live.json",
+      "original_fragment_json_pointer": "/rows/7",
+      "original_merged_json_pointer": "/rows/7"
+    },
+    {
+      "date": "2020-02-13",
+      "run_id": "722fb61954db",
+      "daily_csv_data_row_1based": 9,
+      "baseline_jsonl_line_1based": 9,
+      "candidate_jsonl_lines_1based": [
+        56,
+        57,
+        58,
+        59,
+        60
+      ],
+      "selection_jsonl_lines_1based": [
+        17,
+        18
+      ],
+      "original_fragment_in_audit_archive": "sources/checkpoint_primary_live.json",
+      "original_fragment_json_pointer": "/rows/8",
+      "original_merged_json_pointer": "/rows/8"
+    },
+    {
+      "date": "2020-02-14",
+      "run_id": "722fb61954db",
+      "daily_csv_data_row_1based": 10,
+      "baseline_jsonl_line_1based": 10,
+      "candidate_jsonl_lines_1based": [
+        61,
+        62,
+        63,
+        64,
+        65,
+        66
+      ],
+      "selection_jsonl_lines_1based": [
+        19,
+        20
+      ],
+      "original_fragment_in_audit_archive": "sources/checkpoint_primary_live.json",
+      "original_fragment_json_pointer": "/rows/9",
+      "original_merged_json_pointer": "/rows/9"
+    },
+    {
+      "date": "2020-02-15",
+      "run_id": "722fb61954db",
+      "daily_csv_data_row_1based": 11,
+      "baseline_jsonl_line_1based": 11,
+      "candidate_jsonl_lines_1based": [
+        67,
+        68,
+        69,
+        70,
+        71
+      ],
+      "selection_jsonl_lines_1based": [
+        21,
+        22
+      ],
+      "original_fragment_in_audit_archive": "sources/checkpoint_primary_live.json",
+      "original_fragment_json_pointer": "/rows/10",
+      "original_merged_json_pointer": "/rows/10"
+    },
+    {
+      "date": "2020-02-16",
+      "run_id": "722fb61954db",
+      "daily_csv_data_row_1based": 12,
+      "baseline_jsonl_line_1based": 12,
+      "candidate_jsonl_lines_1based": [
+        72,
+        73,
+        74,
+        75,
+        76
+      ],
+      "selection_jsonl_lines_1based": [
+        23,
+        24
+      ],
+      "original_fragment_in_audit_archive": "sources/checkpoint_primary_live.json",
+      "original_fragment_json_pointer": "/rows/11",
+      "original_merged_json_pointer": "/rows/11"
+    },
+    {
+      "date": "2020-02-17",
+      "run_id": "722fb61954db",
+      "daily_csv_data_row_1based": 13,
+      "baseline_jsonl_line_1based": 13,
+      "candidate_jsonl_lines_1based": [
+        77,
+        78,
+        79,
+        80,
+        81
+      ],
+      "selection_jsonl_lines_1based": [
+        25,
+        26
+      ],
+      "original_fragment_in_audit_archive": "sources/checkpoint_primary_live.json",
+      "original_fragment_json_pointer": "/rows/12",
+      "original_merged_json_pointer": "/rows/12"
+    },
+    {
+      "date": "2020-02-18",
+      "run_id": "722fb61954db",
+      "daily_csv_data_row_1based": 14,
+      "baseline_jsonl_line_1based": 14,
+      "candidate_jsonl_lines_1based": [
+        82,
+        83,
+        84,
+        85,
+        86,
+        87
+      ],
+      "selection_jsonl_lines_1based": [
+        27,
+        28
+      ],
+      "original_fragment_in_audit_archive": "sources/checkpoint_primary_live.json",
+      "original_fragment_json_pointer": "/rows/13",
+      "original_merged_json_pointer": "/rows/13"
+    },
+    {
+      "date": "2020-03-12",
+      "run_id": "722fb61954db",
+      "daily_csv_data_row_1based": 15,
+      "baseline_jsonl_line_1based": 15,
+      "candidate_jsonl_lines_1based": [
+        88,
+        89,
+        90,
+        91,
+        92,
+        93,
+        94,
+        95,
+        96
+      ],
+      "selection_jsonl_lines_1based": [
+        29,
+        30
+      ],
+      "original_fragment_in_audit_archive": "sources/checkpoint_primary_live.json",
+      "original_fragment_json_pointer": "/rows/14",
+      "original_merged_json_pointer": "/rows/14"
+    },
+    {
+      "date": "2020-03-13",
+      "run_id": "722fb61954db",
+      "daily_csv_data_row_1based": 16,
+      "baseline_jsonl_line_1based": 16,
+      "candidate_jsonl_lines_1based": [
+        97,
+        98,
+        99,
+        100,
+        101
+      ],
+      "selection_jsonl_lines_1based": [
+        31,
+        32
+      ],
+      "original_fragment_in_audit_archive": "sources/checkpoint_primary_live.json",
+      "original_fragment_json_pointer": "/rows/15",
+      "original_merged_json_pointer": "/rows/15"
+    },
+    {
+      "date": "2020-03-14",
+      "run_id": "722fb61954db",
+      "daily_csv_data_row_1based": 17,
+      "baseline_jsonl_line_1based": 17,
+      "candidate_jsonl_lines_1based": [
+        102,
+        103,
+        104,
+        105,
+        106
+      ],
+      "selection_jsonl_lines_1based": [
+        33,
+        34
+      ],
+      "original_fragment_in_audit_archive": "sources/checkpoint_primary_live.json",
+      "original_fragment_json_pointer": "/rows/16",
+      "original_merged_json_pointer": "/rows/16"
+    },
+    {
+      "date": "2020-03-15",
+      "run_id": "722fb61954db",
+      "daily_csv_data_row_1based": 18,
+      "baseline_jsonl_line_1based": 18,
+      "candidate_jsonl_lines_1based": [
+        107,
+        108,
+        109,
+        110,
+        111,
+        112
+      ],
+      "selection_jsonl_lines_1based": [
+        35,
+        36
+      ],
+      "original_fragment_in_audit_archive": "sources/checkpoint_primary_live.json",
+      "original_fragment_json_pointer": "/rows/17",
+      "original_merged_json_pointer": "/rows/17"
+    },
+    {
+      "date": "2020-03-16",
+      "run_id": "722fb61954db",
+      "daily_csv_data_row_1based": 19,
+      "baseline_jsonl_line_1based": 19,
+      "candidate_jsonl_lines_1based": [
+        113,
+        114,
+        115,
+        116,
+        117,
+        118,
+        119
+      ],
+      "selection_jsonl_lines_1based": [
+        37,
+        38
+      ],
+      "original_fragment_in_audit_archive": "sources/checkpoint_primary_live.json",
+      "original_fragment_json_pointer": "/rows/18",
+      "original_merged_json_pointer": "/rows/18"
+    },
+    {
+      "date": "2020-03-17",
+      "run_id": "722fb61954db",
+      "daily_csv_data_row_1based": 20,
+      "baseline_jsonl_line_1based": 20,
+      "candidate_jsonl_lines_1based": [
+        120,
+        121,
+        122,
+        123,
+        124
+      ],
+      "selection_jsonl_lines_1based": [
+        39,
+        40
+      ],
+      "original_fragment_in_audit_archive": "sources/checkpoint_primary_live.json",
+      "original_fragment_json_pointer": "/rows/19",
+      "original_merged_json_pointer": "/rows/19"
+    },
+    {
+      "date": "2020-03-18",
+      "run_id": "deefa28a47e6",
+      "daily_csv_data_row_1based": 21,
+      "baseline_jsonl_line_1based": 21,
+      "candidate_jsonl_lines_1based": [
+        125,
+        126,
+        127,
+        128,
+        129,
+        130,
+        131
+      ],
+      "selection_jsonl_lines_1based": [
+        41,
+        42
+      ],
+      "original_fragment_in_audit_archive": "sources/results_primary_p1.json",
+      "original_fragment_json_pointer": "/rows/0",
+      "original_merged_json_pointer": "/rows/20"
+    },
+    {
+      "date": "2020-04-12",
+      "run_id": "deefa28a47e6",
+      "daily_csv_data_row_1based": 22,
+      "baseline_jsonl_line_1based": 22,
+      "candidate_jsonl_lines_1based": [
+        132,
+        133,
+        134,
+        135,
+        136
+      ],
+      "selection_jsonl_lines_1based": [
+        43,
+        44
+      ],
+      "original_fragment_in_audit_archive": "sources/results_primary_p1.json",
+      "original_fragment_json_pointer": "/rows/1",
+      "original_merged_json_pointer": "/rows/21"
+    },
+    {
+      "date": "2020-04-13",
+      "run_id": "deefa28a47e6",
+      "daily_csv_data_row_1based": 23,
+      "baseline_jsonl_line_1based": 23,
+      "candidate_jsonl_lines_1based": [
+        137,
+        138,
+        139,
+        140,
+        141
+      ],
+      "selection_jsonl_lines_1based": [
+        45,
+        46
+      ],
+      "original_fragment_in_audit_archive": "sources/results_primary_p1.json",
+      "original_fragment_json_pointer": "/rows/2",
+      "original_merged_json_pointer": "/rows/22"
+    },
+    {
+      "date": "2020-04-14",
+      "run_id": "deefa28a47e6",
+      "daily_csv_data_row_1based": 24,
+      "baseline_jsonl_line_1based": 24,
+      "candidate_jsonl_lines_1based": [
+        142,
+        143,
+        144,
+        145,
+        146,
+        147,
+        148,
+        149
+      ],
+      "selection_jsonl_lines_1based": [
+        47,
+        48
+      ],
+      "original_fragment_in_audit_archive": "sources/results_primary_p1.json",
+      "original_fragment_json_pointer": "/rows/3",
+      "original_merged_json_pointer": "/rows/23"
+    },
+    {
+      "date": "2020-04-15",
+      "run_id": "deefa28a47e6",
+      "daily_csv_data_row_1based": 25,
+      "baseline_jsonl_line_1based": 25,
+      "candidate_jsonl_lines_1based": [
+        150,
+        151,
+        152,
+        153,
+        154
+      ],
+      "selection_jsonl_lines_1based": [
+        49,
+        50
+      ],
+      "original_fragment_in_audit_archive": "sources/results_primary_p1.json",
+      "original_fragment_json_pointer": "/rows/4",
+      "original_merged_json_pointer": "/rows/24"
+    },
+    {
+      "date": "2020-04-16",
+      "run_id": "deefa28a47e6",
+      "daily_csv_data_row_1based": 26,
+      "baseline_jsonl_line_1based": 26,
+      "candidate_jsonl_lines_1based": [
+        155,
+        156,
+        157,
+        158,
+        159,
+        160
+      ],
+      "selection_jsonl_lines_1based": [
+        51,
+        52
+      ],
+      "original_fragment_in_audit_archive": "sources/results_primary_p1.json",
+      "original_fragment_json_pointer": "/rows/5",
+      "original_merged_json_pointer": "/rows/25"
+    },
+    {
+      "date": "2020-04-17",
+      "run_id": "deefa28a47e6",
+      "daily_csv_data_row_1based": 27,
+      "baseline_jsonl_line_1based": 27,
+      "candidate_jsonl_lines_1based": [
+        161,
+        162,
+        163,
+        164,
+        165,
+        166,
+        167,
+        168
+      ],
+      "selection_jsonl_lines_1based": [
+        53,
+        54
+      ],
+      "original_fragment_in_audit_archive": "sources/results_primary_p1.json",
+      "original_fragment_json_pointer": "/rows/6",
+      "original_merged_json_pointer": "/rows/26"
+    },
+    {
+      "date": "2020-04-18",
+      "run_id": "deefa28a47e6",
+      "daily_csv_data_row_1based": 28,
+      "baseline_jsonl_line_1based": 28,
+      "candidate_jsonl_lines_1based": [
+        169,
+        170,
+        171,
+        172,
+        173
+      ],
+      "selection_jsonl_lines_1based": [
+        55,
+        56
+      ],
+      "original_fragment_in_audit_archive": "sources/results_primary_p1.json",
+      "original_fragment_json_pointer": "/rows/7",
+      "original_merged_json_pointer": "/rows/27"
+    },
+    {
+      "date": "2020-05-12",
+      "run_id": "deefa28a47e6",
+      "daily_csv_data_row_1based": 29,
+      "baseline_jsonl_line_1based": 29,
+      "candidate_jsonl_lines_1based": [
+        174,
+        175,
+        176,
+        177,
+        178
+      ],
+      "selection_jsonl_lines_1based": [
+        57,
+        58
+      ],
+      "original_fragment_in_audit_archive": "sources/results_primary_p1.json",
+      "original_fragment_json_pointer": "/rows/8",
+      "original_merged_json_pointer": "/rows/28"
+    },
+    {
+      "date": "2020-05-13",
+      "run_id": "deefa28a47e6",
+      "daily_csv_data_row_1based": 30,
+      "baseline_jsonl_line_1based": 30,
+      "candidate_jsonl_lines_1based": [
+        179,
+        180,
+        181,
+        182,
+        183,
+        184,
+        185
+      ],
+      "selection_jsonl_lines_1based": [
+        59,
+        60
+      ],
+      "original_fragment_in_audit_archive": "sources/results_primary_p1.json",
+      "original_fragment_json_pointer": "/rows/9",
+      "original_merged_json_pointer": "/rows/29"
+    },
+    {
+      "date": "2020-05-14",
+      "run_id": "deefa28a47e6",
+      "daily_csv_data_row_1based": 31,
+      "baseline_jsonl_line_1based": 31,
+      "candidate_jsonl_lines_1based": [
+        186,
+        187,
+        188,
+        189,
+        190,
+        191,
+        192
+      ],
+      "selection_jsonl_lines_1based": [
+        61,
+        62
+      ],
+      "original_fragment_in_audit_archive": "sources/results_primary_p1.json",
+      "original_fragment_json_pointer": "/rows/10",
+      "original_merged_json_pointer": "/rows/30"
+    },
+    {
+      "date": "2020-05-15",
+      "run_id": "deefa28a47e6",
+      "daily_csv_data_row_1based": 32,
+      "baseline_jsonl_line_1based": 32,
+      "candidate_jsonl_lines_1based": [
+        193,
+        194,
+        195,
+        196,
+        197
+      ],
+      "selection_jsonl_lines_1based": [
+        63,
+        64
+      ],
+      "original_fragment_in_audit_archive": "sources/results_primary_p1.json",
+      "original_fragment_json_pointer": "/rows/11",
+      "original_merged_json_pointer": "/rows/31"
+    },
+    {
+      "date": "2020-05-16",
+      "run_id": "deefa28a47e6",
+      "daily_csv_data_row_1based": 33,
+      "baseline_jsonl_line_1based": 33,
+      "candidate_jsonl_lines_1based": [
+        198,
+        199,
+        200,
+        201,
+        202,
+        203,
+        204
+      ],
+      "selection_jsonl_lines_1based": [
+        65,
+        66
+      ],
+      "original_fragment_in_audit_archive": "sources/results_primary_p1.json",
+      "original_fragment_json_pointer": "/rows/12",
+      "original_merged_json_pointer": "/rows/32"
+    },
+    {
+      "date": "2020-05-17",
+      "run_id": "deefa28a47e6",
+      "daily_csv_data_row_1based": 34,
+      "baseline_jsonl_line_1based": 34,
+      "candidate_jsonl_lines_1based": [
+        205,
+        206,
+        207,
+        208,
+        209,
+        210,
+        211,
+        212,
+        213
+      ],
+      "selection_jsonl_lines_1based": [
+        67,
+        68
+      ],
+      "original_fragment_in_audit_archive": "sources/results_primary_p1.json",
+      "original_fragment_json_pointer": "/rows/13",
+      "original_merged_json_pointer": "/rows/33"
+    },
+    {
+      "date": "2020-05-18",
+      "run_id": "deefa28a47e6",
+      "daily_csv_data_row_1based": 35,
+      "baseline_jsonl_line_1based": 35,
+      "candidate_jsonl_lines_1based": [
+        214,
+        215,
+        216,
+        217,
+        218,
+        219,
+        220,
+        221
+      ],
+      "selection_jsonl_lines_1based": [
+        69,
+        70
+      ],
+      "original_fragment_in_audit_archive": "sources/results_primary_p1.json",
+      "original_fragment_json_pointer": "/rows/14",
+      "original_merged_json_pointer": "/rows/34"
+    },
+    {
+      "date": "2020-06-11",
+      "run_id": "deefa28a47e6",
+      "daily_csv_data_row_1based": 36,
+      "baseline_jsonl_line_1based": 36,
+      "candidate_jsonl_lines_1based": [
+        222,
+        223,
+        224,
+        225,
+        226
+      ],
+      "selection_jsonl_lines_1based": [
+        71,
+        72
+      ],
+      "original_fragment_in_audit_archive": "sources/results_primary_p1.json",
+      "original_fragment_json_pointer": "/rows/15",
+      "original_merged_json_pointer": "/rows/35"
+    },
+    {
+      "date": "2020-06-12",
+      "run_id": "deefa28a47e6",
+      "daily_csv_data_row_1based": 37,
+      "baseline_jsonl_line_1based": 37,
+      "candidate_jsonl_lines_1based": [
+        227,
+        228,
+        229,
+        230,
+        231,
+        232,
+        233
+      ],
+      "selection_jsonl_lines_1based": [
+        73,
+        74
+      ],
+      "original_fragment_in_audit_archive": "sources/results_primary_p1.json",
+      "original_fragment_json_pointer": "/rows/16",
+      "original_merged_json_pointer": "/rows/36"
+    },
+    {
+      "date": "2020-06-13",
+      "run_id": "deefa28a47e6",
+      "daily_csv_data_row_1based": 38,
+      "baseline_jsonl_line_1based": 38,
+      "candidate_jsonl_lines_1based": [
+        234,
+        235,
+        236,
+        237,
+        238,
+        239
+      ],
+      "selection_jsonl_lines_1based": [
+        75,
+        76
+      ],
+      "original_fragment_in_audit_archive": "sources/results_primary_p1.json",
+      "original_fragment_json_pointer": "/rows/17",
+      "original_merged_json_pointer": "/rows/37"
+    },
+    {
+      "date": "2020-06-14",
+      "run_id": "deefa28a47e6",
+      "daily_csv_data_row_1based": 39,
+      "baseline_jsonl_line_1based": 39,
+      "candidate_jsonl_lines_1based": [
+        240,
+        241,
+        242,
+        243,
+        244,
+        245,
+        246
+      ],
+      "selection_jsonl_lines_1based": [
+        77,
+        78
+      ],
+      "original_fragment_in_audit_archive": "sources/results_primary_p1.json",
+      "original_fragment_json_pointer": "/rows/18",
+      "original_merged_json_pointer": "/rows/38"
+    },
+    {
+      "date": "2020-06-15",
+      "run_id": "deefa28a47e6",
+      "daily_csv_data_row_1based": 40,
+      "baseline_jsonl_line_1based": 40,
+      "candidate_jsonl_lines_1based": [
+        247,
+        248,
+        249,
+        250,
+        251,
+        252
+      ],
+      "selection_jsonl_lines_1based": [
+        79,
+        80
+      ],
+      "original_fragment_in_audit_archive": "sources/results_primary_p1.json",
+      "original_fragment_json_pointer": "/rows/19",
+      "original_merged_json_pointer": "/rows/39"
+    },
+    {
+      "date": "2020-06-16",
+      "run_id": "deefa28a47e6",
+      "daily_csv_data_row_1based": 41,
+      "baseline_jsonl_line_1based": 41,
+      "candidate_jsonl_lines_1based": [
+        253,
+        254,
+        255,
+        256,
+        257,
+        258,
+        259,
+        260
+      ],
+      "selection_jsonl_lines_1based": [
+        81,
+        82
+      ],
+      "original_fragment_in_audit_archive": "sources/results_primary_p1.json",
+      "original_fragment_json_pointer": "/rows/20",
+      "original_merged_json_pointer": "/rows/40"
+    },
+    {
+      "date": "2020-06-17",
+      "run_id": "deefa28a47e6",
+      "daily_csv_data_row_1based": 42,
+      "baseline_jsonl_line_1based": 42,
+      "candidate_jsonl_lines_1based": [
+        261,
+        262,
+        263,
+        264,
+        265
+      ],
+      "selection_jsonl_lines_1based": [
+        83,
+        84
+      ],
+      "original_fragment_in_audit_archive": "sources/results_primary_p1.json",
+      "original_fragment_json_pointer": "/rows/21",
+      "original_merged_json_pointer": "/rows/41"
+    },
+    {
+      "date": "2020-07-12",
+      "run_id": "5eedea68472f",
+      "daily_csv_data_row_1based": 43,
+      "baseline_jsonl_line_1based": 43,
+      "candidate_jsonl_lines_1based": [
+        266,
+        267,
+        268,
+        269,
+        270,
+        271,
+        272,
+        273
+      ],
+      "selection_jsonl_lines_1based": [
+        85,
+        86
+      ],
+      "original_fragment_in_audit_archive": "sources/results_primary_p2.json",
+      "original_fragment_json_pointer": "/rows/0",
+      "original_merged_json_pointer": "/rows/42"
+    },
+    {
+      "date": "2020-07-13",
+      "run_id": "5eedea68472f",
+      "daily_csv_data_row_1based": 44,
+      "baseline_jsonl_line_1based": 44,
+      "candidate_jsonl_lines_1based": [
+        274,
+        275,
+        276,
+        277,
+        278,
+        279,
+        280
+      ],
+      "selection_jsonl_lines_1based": [
+        87,
+        88
+      ],
+      "original_fragment_in_audit_archive": "sources/results_primary_p2.json",
+      "original_fragment_json_pointer": "/rows/1",
+      "original_merged_json_pointer": "/rows/43"
+    },
+    {
+      "date": "2020-07-14",
+      "run_id": "5eedea68472f",
+      "daily_csv_data_row_1based": 45,
+      "baseline_jsonl_line_1based": 45,
+      "candidate_jsonl_lines_1based": [
+        281,
+        282,
+        283,
+        284,
+        285
+      ],
+      "selection_jsonl_lines_1based": [
+        89,
+        90
+      ],
+      "original_fragment_in_audit_archive": "sources/results_primary_p2.json",
+      "original_fragment_json_pointer": "/rows/2",
+      "original_merged_json_pointer": "/rows/44"
+    },
+    {
+      "date": "2020-07-15",
+      "run_id": "5eedea68472f",
+      "daily_csv_data_row_1based": 46,
+      "baseline_jsonl_line_1based": 46,
+      "candidate_jsonl_lines_1based": [
+        286,
+        287,
+        288,
+        289,
+        290
+      ],
+      "selection_jsonl_lines_1based": [
+        91,
+        92
+      ],
+      "original_fragment_in_audit_archive": "sources/results_primary_p2.json",
+      "original_fragment_json_pointer": "/rows/3",
+      "original_merged_json_pointer": "/rows/45"
+    },
+    {
+      "date": "2020-07-16",
+      "run_id": "5eedea68472f",
+      "daily_csv_data_row_1based": 47,
+      "baseline_jsonl_line_1based": 47,
+      "candidate_jsonl_lines_1based": [
+        291,
+        292,
+        293,
+        294,
+        295
+      ],
+      "selection_jsonl_lines_1based": [
+        93,
+        94
+      ],
+      "original_fragment_in_audit_archive": "sources/results_primary_p2.json",
+      "original_fragment_json_pointer": "/rows/4",
+      "original_merged_json_pointer": "/rows/46"
+    },
+    {
+      "date": "2020-07-17",
+      "run_id": "5eedea68472f",
+      "daily_csv_data_row_1based": 48,
+      "baseline_jsonl_line_1based": 48,
+      "candidate_jsonl_lines_1based": [
+        296,
+        297,
+        298,
+        299,
+        300,
+        301
+      ],
+      "selection_jsonl_lines_1based": [
+        95,
+        96
+      ],
+      "original_fragment_in_audit_archive": "sources/results_primary_p2.json",
+      "original_fragment_json_pointer": "/rows/5",
+      "original_merged_json_pointer": "/rows/47"
+    },
+    {
+      "date": "2020-07-18",
+      "run_id": "5eedea68472f",
+      "daily_csv_data_row_1based": 49,
+      "baseline_jsonl_line_1based": 49,
+      "candidate_jsonl_lines_1based": [
+        302,
+        303,
+        304,
+        305,
+        306,
+        307,
+        308,
+        309,
+        310
+      ],
+      "selection_jsonl_lines_1based": [
+        97,
+        98
+      ],
+      "original_fragment_in_audit_archive": "sources/results_primary_p2.json",
+      "original_fragment_json_pointer": "/rows/6",
+      "original_merged_json_pointer": "/rows/48"
+    },
+    {
+      "date": "2020-08-12",
+      "run_id": "5eedea68472f",
+      "daily_csv_data_row_1based": 50,
+      "baseline_jsonl_line_1based": 50,
+      "candidate_jsonl_lines_1based": [
+        311,
+        312,
+        313,
+        314,
+        315,
+        316,
+        317
+      ],
+      "selection_jsonl_lines_1based": [
+        99,
+        100
+      ],
+      "original_fragment_in_audit_archive": "sources/results_primary_p2.json",
+      "original_fragment_json_pointer": "/rows/7",
+      "original_merged_json_pointer": "/rows/49"
+    },
+    {
+      "date": "2020-08-13",
+      "run_id": "5eedea68472f",
+      "daily_csv_data_row_1based": 51,
+      "baseline_jsonl_line_1based": 51,
+      "candidate_jsonl_lines_1based": [
+        318,
+        319,
+        320,
+        321,
+        322,
+        323,
+        324,
+        325,
+        326
+      ],
+      "selection_jsonl_lines_1based": [
+        101,
+        102
+      ],
+      "original_fragment_in_audit_archive": "sources/results_primary_p2.json",
+      "original_fragment_json_pointer": "/rows/8",
+      "original_merged_json_pointer": "/rows/50"
+    },
+    {
+      "date": "2020-08-14",
+      "run_id": "5eedea68472f",
+      "daily_csv_data_row_1based": 52,
+      "baseline_jsonl_line_1based": 52,
+      "candidate_jsonl_lines_1based": [
+        327,
+        328,
+        329,
+        330,
+        331
+      ],
+      "selection_jsonl_lines_1based": [
+        103,
+        104
+      ],
+      "original_fragment_in_audit_archive": "sources/results_primary_p2.json",
+      "original_fragment_json_pointer": "/rows/9",
+      "original_merged_json_pointer": "/rows/51"
+    },
+    {
+      "date": "2020-08-15",
+      "run_id": "5eedea68472f",
+      "daily_csv_data_row_1based": 53,
+      "baseline_jsonl_line_1based": 53,
+      "candidate_jsonl_lines_1based": [
+        332,
+        333,
+        334,
+        335,
+        336,
+        337,
+        338,
+        339
+      ],
+      "selection_jsonl_lines_1based": [
+        105,
+        106
+      ],
+      "original_fragment_in_audit_archive": "sources/results_primary_p2.json",
+      "original_fragment_json_pointer": "/rows/10",
+      "original_merged_json_pointer": "/rows/52"
+    },
+    {
+      "date": "2020-08-16",
+      "run_id": "5eedea68472f",
+      "daily_csv_data_row_1based": 54,
+      "baseline_jsonl_line_1based": 54,
+      "candidate_jsonl_lines_1based": [
+        340,
+        341,
+        342,
+        343,
+        344
+      ],
+      "selection_jsonl_lines_1based": [
+        107,
+        108
+      ],
+      "original_fragment_in_audit_archive": "sources/results_primary_p2.json",
+      "original_fragment_json_pointer": "/rows/11",
+      "original_merged_json_pointer": "/rows/53"
+    },
+    {
+      "date": "2020-08-17",
+      "run_id": "5eedea68472f",
+      "daily_csv_data_row_1based": 55,
+      "baseline_jsonl_line_1based": 55,
+      "candidate_jsonl_lines_1based": [
+        345,
+        346,
+        347,
+        348,
+        349,
+        350
+      ],
+      "selection_jsonl_lines_1based": [
+        109,
+        110
+      ],
+      "original_fragment_in_audit_archive": "sources/results_primary_p2.json",
+      "original_fragment_json_pointer": "/rows/12",
+      "original_merged_json_pointer": "/rows/54"
+    },
+    {
+      "date": "2020-08-18",
+      "run_id": "5eedea68472f",
+      "daily_csv_data_row_1based": 56,
+      "baseline_jsonl_line_1based": 56,
+      "candidate_jsonl_lines_1based": [
+        351,
+        352,
+        353,
+        354,
+        355
+      ],
+      "selection_jsonl_lines_1based": [
+        111,
+        112
+      ],
+      "original_fragment_in_audit_archive": "sources/results_primary_p2.json",
+      "original_fragment_json_pointer": "/rows/13",
+      "original_merged_json_pointer": "/rows/55"
+    },
+    {
+      "date": "2020-09-12",
+      "run_id": "5eedea68472f",
+      "daily_csv_data_row_1based": 57,
+      "baseline_jsonl_line_1based": 57,
+      "candidate_jsonl_lines_1based": [
+        356,
+        357,
+        358,
+        359,
+        360,
+        361,
+        362
+      ],
+      "selection_jsonl_lines_1based": [
+        113,
+        114
+      ],
+      "original_fragment_in_audit_archive": "sources/results_primary_p2.json",
+      "original_fragment_json_pointer": "/rows/14",
+      "original_merged_json_pointer": "/rows/56"
+    },
+    {
+      "date": "2020-09-13",
+      "run_id": "5eedea68472f",
+      "daily_csv_data_row_1based": 58,
+      "baseline_jsonl_line_1based": 58,
+      "candidate_jsonl_lines_1based": [
+        363,
+        364,
+        365,
+        366,
+        367,
+        368,
+        369,
+        370,
+        371
+      ],
+      "selection_jsonl_lines_1based": [
+        115,
+        116
+      ],
+      "original_fragment_in_audit_archive": "sources/results_primary_p2.json",
+      "original_fragment_json_pointer": "/rows/15",
+      "original_merged_json_pointer": "/rows/57"
+    },
+    {
+      "date": "2020-09-14",
+      "run_id": "5eedea68472f",
+      "daily_csv_data_row_1based": 59,
+      "baseline_jsonl_line_1based": 59,
+      "candidate_jsonl_lines_1based": [
+        372,
+        373,
+        374,
+        375,
+        376,
+        377,
+        378,
+        379
+      ],
+      "selection_jsonl_lines_1based": [
+        117,
+        118
+      ],
+      "original_fragment_in_audit_archive": "sources/results_primary_p2.json",
+      "original_fragment_json_pointer": "/rows/16",
+      "original_merged_json_pointer": "/rows/58"
+    },
+    {
+      "date": "2020-09-15",
+      "run_id": "5eedea68472f",
+      "daily_csv_data_row_1based": 60,
+      "baseline_jsonl_line_1based": 60,
+      "candidate_jsonl_lines_1based": [
+        380,
+        381,
+        382,
+        383,
+        384
+      ],
+      "selection_jsonl_lines_1based": [
+        119,
+        120
+      ],
+      "original_fragment_in_audit_archive": "sources/results_primary_p2.json",
+      "original_fragment_json_pointer": "/rows/17",
+      "original_merged_json_pointer": "/rows/59"
+    },
+    {
+      "date": "2020-09-16",
+      "run_id": "5eedea68472f",
+      "daily_csv_data_row_1based": 61,
+      "baseline_jsonl_line_1based": 61,
+      "candidate_jsonl_lines_1based": [
+        385,
+        386,
+        387,
+        388,
+        389
+      ],
+      "selection_jsonl_lines_1based": [
+        121,
+        122
+      ],
+      "original_fragment_in_audit_archive": "sources/results_primary_p2.json",
+      "original_fragment_json_pointer": "/rows/18",
+      "original_merged_json_pointer": "/rows/60"
+    },
+    {
+      "date": "2020-09-17",
+      "run_id": "5eedea68472f",
+      "daily_csv_data_row_1based": 62,
+      "baseline_jsonl_line_1based": 62,
+      "candidate_jsonl_lines_1based": [
+        390,
+        391,
+        392,
+        393,
+        394,
+        395
+      ],
+      "selection_jsonl_lines_1based": [
+        123,
+        124
+      ],
+      "original_fragment_in_audit_archive": "sources/results_primary_p2.json",
+      "original_fragment_json_pointer": "/rows/19",
+      "original_merged_json_pointer": "/rows/61"
+    },
+    {
+      "date": "2020-09-18",
+      "run_id": "5eedea68472f",
+      "daily_csv_data_row_1based": 63,
+      "baseline_jsonl_line_1based": 63,
+      "candidate_jsonl_lines_1based": [
+        396,
+        397,
+        398,
+        399,
+        400,
+        401,
+        402,
+        403
+      ],
+      "selection_jsonl_lines_1based": [
+        125,
+        126
+      ],
+      "original_fragment_in_audit_archive": "sources/results_primary_p2.json",
+      "original_fragment_json_pointer": "/rows/20",
+      "original_merged_json_pointer": "/rows/62"
+    },
+    {
+      "date": "2020-10-12",
+      "run_id": "5eedea68472f",
+      "daily_csv_data_row_1based": 64,
+      "baseline_jsonl_line_1based": 64,
+      "candidate_jsonl_lines_1based": [
+        404,
+        405,
+        406,
+        407,
+        408
+      ],
+      "selection_jsonl_lines_1based": [
+        127,
+        128
+      ],
+      "original_fragment_in_audit_archive": "sources/results_primary_p2.json",
+      "original_fragment_json_pointer": "/rows/21",
+      "original_merged_json_pointer": "/rows/63"
+    },
+    {
+      "date": "2020-10-13",
+      "run_id": "1082948b63b3",
+      "daily_csv_data_row_1based": 65,
+      "baseline_jsonl_line_1based": 65,
+      "candidate_jsonl_lines_1based": [
+        409,
+        410,
+        411,
+        412,
+        413
+      ],
+      "selection_jsonl_lines_1based": [
+        129,
+        130
+      ],
+      "original_fragment_in_audit_archive": "sources/results_primary_p3.json",
+      "original_fragment_json_pointer": "/rows/0",
+      "original_merged_json_pointer": "/rows/64"
+    },
+    {
+      "date": "2020-10-14",
+      "run_id": "1082948b63b3",
+      "daily_csv_data_row_1based": 66,
+      "baseline_jsonl_line_1based": 66,
+      "candidate_jsonl_lines_1based": [
+        414,
+        415,
+        416,
+        417,
+        418
+      ],
+      "selection_jsonl_lines_1based": [
+        131,
+        132
+      ],
+      "original_fragment_in_audit_archive": "sources/results_primary_p3.json",
+      "original_fragment_json_pointer": "/rows/1",
+      "original_merged_json_pointer": "/rows/65"
+    },
+    {
+      "date": "2020-10-15",
+      "run_id": "1082948b63b3",
+      "daily_csv_data_row_1based": 67,
+      "baseline_jsonl_line_1based": 67,
+      "candidate_jsonl_lines_1based": [
+        419,
+        420,
+        421,
+        422,
+        423
+      ],
+      "selection_jsonl_lines_1based": [
+        133,
+        134
+      ],
+      "original_fragment_in_audit_archive": "sources/results_primary_p3.json",
+      "original_fragment_json_pointer": "/rows/2",
+      "original_merged_json_pointer": "/rows/66"
+    },
+    {
+      "date": "2020-10-16",
+      "run_id": "1082948b63b3",
+      "daily_csv_data_row_1based": 68,
+      "baseline_jsonl_line_1based": 68,
+      "candidate_jsonl_lines_1based": [
+        424,
+        425,
+        426,
+        427,
+        428,
+        429
+      ],
+      "selection_jsonl_lines_1based": [
+        135,
+        136
+      ],
+      "original_fragment_in_audit_archive": "sources/results_primary_p3.json",
+      "original_fragment_json_pointer": "/rows/3",
+      "original_merged_json_pointer": "/rows/67"
+    },
+    {
+      "date": "2020-10-17",
+      "run_id": "1082948b63b3",
+      "daily_csv_data_row_1based": 69,
+      "baseline_jsonl_line_1based": 69,
+      "candidate_jsonl_lines_1based": [
+        430,
+        431,
+        432,
+        433,
+        434,
+        435,
+        436,
+        437
+      ],
+      "selection_jsonl_lines_1based": [
+        137,
+        138
+      ],
+      "original_fragment_in_audit_archive": "sources/results_primary_p3.json",
+      "original_fragment_json_pointer": "/rows/4",
+      "original_merged_json_pointer": "/rows/68"
+    },
+    {
+      "date": "2020-10-18",
+      "run_id": "1082948b63b3",
+      "daily_csv_data_row_1based": 70,
+      "baseline_jsonl_line_1based": 70,
+      "candidate_jsonl_lines_1based": [
+        438,
+        439,
+        440,
+        441,
+        442,
+        443
+      ],
+      "selection_jsonl_lines_1based": [
+        139,
+        140
+      ],
+      "original_fragment_in_audit_archive": "sources/results_primary_p3.json",
+      "original_fragment_json_pointer": "/rows/5",
+      "original_merged_json_pointer": "/rows/69"
+    },
+    {
+      "date": "2020-11-12",
+      "run_id": "1082948b63b3",
+      "daily_csv_data_row_1based": 71,
+      "baseline_jsonl_line_1based": 71,
+      "candidate_jsonl_lines_1based": [
+        444,
+        445,
+        446,
+        447,
+        448,
+        449
+      ],
+      "selection_jsonl_lines_1based": [
+        141,
+        142
+      ],
+      "original_fragment_in_audit_archive": "sources/results_primary_p3.json",
+      "original_fragment_json_pointer": "/rows/6",
+      "original_merged_json_pointer": "/rows/70"
+    },
+    {
+      "date": "2020-11-13",
+      "run_id": "1082948b63b3",
+      "daily_csv_data_row_1based": 72,
+      "baseline_jsonl_line_1based": 72,
+      "candidate_jsonl_lines_1based": [
+        450,
+        451,
+        452,
+        453,
+        454,
+        455,
+        456,
+        457
+      ],
+      "selection_jsonl_lines_1based": [
+        143,
+        144
+      ],
+      "original_fragment_in_audit_archive": "sources/results_primary_p3.json",
+      "original_fragment_json_pointer": "/rows/7",
+      "original_merged_json_pointer": "/rows/71"
+    },
+    {
+      "date": "2020-11-14",
+      "run_id": "1082948b63b3",
+      "daily_csv_data_row_1based": 73,
+      "baseline_jsonl_line_1based": 73,
+      "candidate_jsonl_lines_1based": [
+        458,
+        459,
+        460,
+        461,
+        462
+      ],
+      "selection_jsonl_lines_1based": [
+        145,
+        146
+      ],
+      "original_fragment_in_audit_archive": "sources/results_primary_p3.json",
+      "original_fragment_json_pointer": "/rows/8",
+      "original_merged_json_pointer": "/rows/72"
+    },
+    {
+      "date": "2020-11-15",
+      "run_id": "1082948b63b3",
+      "daily_csv_data_row_1based": 74,
+      "baseline_jsonl_line_1based": 74,
+      "candidate_jsonl_lines_1based": [
+        463,
+        464,
+        465,
+        466,
+        467
+      ],
+      "selection_jsonl_lines_1based": [
+        147,
+        148
+      ],
+      "original_fragment_in_audit_archive": "sources/results_primary_p3.json",
+      "original_fragment_json_pointer": "/rows/9",
+      "original_merged_json_pointer": "/rows/73"
+    },
+    {
+      "date": "2020-11-16",
+      "run_id": "1082948b63b3",
+      "daily_csv_data_row_1based": 75,
+      "baseline_jsonl_line_1based": 75,
+      "candidate_jsonl_lines_1based": [
+        468,
+        469,
+        470,
+        471,
+        472,
+        473,
+        474,
+        475,
+        476
+      ],
+      "selection_jsonl_lines_1based": [
+        149,
+        150
+      ],
+      "original_fragment_in_audit_archive": "sources/results_primary_p3.json",
+      "original_fragment_json_pointer": "/rows/10",
+      "original_merged_json_pointer": "/rows/74"
+    },
+    {
+      "date": "2020-11-17",
+      "run_id": "1082948b63b3",
+      "daily_csv_data_row_1based": 76,
+      "baseline_jsonl_line_1based": 76,
+      "candidate_jsonl_lines_1based": [
+        477,
+        478,
+        479,
+        480,
+        481,
+        482,
+        483,
+        484
+      ],
+      "selection_jsonl_lines_1based": [
+        151,
+        152
+      ],
+      "original_fragment_in_audit_archive": "sources/results_primary_p3.json",
+      "original_fragment_json_pointer": "/rows/11",
+      "original_merged_json_pointer": "/rows/75"
+    },
+    {
+      "date": "2020-11-18",
+      "run_id": "1082948b63b3",
+      "daily_csv_data_row_1based": 77,
+      "baseline_jsonl_line_1based": 77,
+      "candidate_jsonl_lines_1based": [
+        485,
+        486,
+        487,
+        488,
+        489,
+        490
+      ],
+      "selection_jsonl_lines_1based": [
+        153,
+        154
+      ],
+      "original_fragment_in_audit_archive": "sources/results_primary_p3.json",
+      "original_fragment_json_pointer": "/rows/12",
+      "original_merged_json_pointer": "/rows/76"
+    },
+    {
+      "date": "2020-12-12",
+      "run_id": "1082948b63b3",
+      "daily_csv_data_row_1based": 78,
+      "baseline_jsonl_line_1based": 78,
+      "candidate_jsonl_lines_1based": [
+        491,
+        492,
+        493,
+        494,
+        495,
+        496,
+        497
+      ],
+      "selection_jsonl_lines_1based": [
+        155,
+        156
+      ],
+      "original_fragment_in_audit_archive": "sources/results_primary_p3.json",
+      "original_fragment_json_pointer": "/rows/13",
+      "original_merged_json_pointer": "/rows/77"
+    },
+    {
+      "date": "2020-12-13",
+      "run_id": "1082948b63b3",
+      "daily_csv_data_row_1based": 79,
+      "baseline_jsonl_line_1based": 79,
+      "candidate_jsonl_lines_1based": [
+        498,
+        499,
+        500,
+        501,
+        502,
+        503,
+        504,
+        505,
+        506
+      ],
+      "selection_jsonl_lines_1based": [
+        157,
+        158
+      ],
+      "original_fragment_in_audit_archive": "sources/results_primary_p3.json",
+      "original_fragment_json_pointer": "/rows/14",
+      "original_merged_json_pointer": "/rows/78"
+    },
+    {
+      "date": "2020-12-14",
+      "run_id": "1082948b63b3",
+      "daily_csv_data_row_1based": 80,
+      "baseline_jsonl_line_1based": 80,
+      "candidate_jsonl_lines_1based": [
+        507,
+        508,
+        509,
+        510,
+        511,
+        512
+      ],
+      "selection_jsonl_lines_1based": [
+        159,
+        160
+      ],
+      "original_fragment_in_audit_archive": "sources/results_primary_p3.json",
+      "original_fragment_json_pointer": "/rows/15",
+      "original_merged_json_pointer": "/rows/79"
+    },
+    {
+      "date": "2020-12-15",
+      "run_id": "1082948b63b3",
+      "daily_csv_data_row_1based": 81,
+      "baseline_jsonl_line_1based": 81,
+      "candidate_jsonl_lines_1based": [
+        513,
+        514,
+        515,
+        516,
+        517,
+        518,
+        519,
+        520
+      ],
+      "selection_jsonl_lines_1based": [
+        161,
+        162
+      ],
+      "original_fragment_in_audit_archive": "sources/results_primary_p3.json",
+      "original_fragment_json_pointer": "/rows/16",
+      "original_merged_json_pointer": "/rows/80"
+    },
+    {
+      "date": "2020-12-16",
+      "run_id": "1082948b63b3",
+      "daily_csv_data_row_1based": 82,
+      "baseline_jsonl_line_1based": 82,
+      "candidate_jsonl_lines_1based": [
+        521,
+        522,
+        523,
+        524,
+        525,
+        526,
+        527,
+        528
+      ],
+      "selection_jsonl_lines_1based": [
+        163,
+        164
+      ],
+      "original_fragment_in_audit_archive": "sources/results_primary_p3.json",
+      "original_fragment_json_pointer": "/rows/17",
+      "original_merged_json_pointer": "/rows/81"
+    },
+    {
+      "date": "2020-12-17",
+      "run_id": "1082948b63b3",
+      "daily_csv_data_row_1based": 83,
+      "baseline_jsonl_line_1based": 83,
+      "candidate_jsonl_lines_1based": [
+        529,
+        530,
+        531,
+        532,
+        533,
+        534,
+        535,
+        536
+      ],
+      "selection_jsonl_lines_1based": [
+        165,
+        166
+      ],
+      "original_fragment_in_audit_archive": "sources/results_primary_p3.json",
+      "original_fragment_json_pointer": "/rows/18",
+      "original_merged_json_pointer": "/rows/82"
+    },
+    {
+      "date": "2020-12-18",
+      "run_id": "1082948b63b3",
+      "daily_csv_data_row_1based": 84,
+      "baseline_jsonl_line_1based": 84,
+      "candidate_jsonl_lines_1based": [
+        537,
+        538,
+        539,
+        540,
+        541,
+        542,
+        543
+      ],
+      "selection_jsonl_lines_1based": [
+        167,
+        168
+      ],
+      "original_fragment_in_audit_archive": "sources/results_primary_p3.json",
+      "original_fragment_json_pointer": "/rows/19",
+      "original_merged_json_pointer": "/rows/83"
+    }
+  ],
+  "calculation_provenance_in_audit_archive": [
+    {
+      "date": "2020-01-12",
+      "arm": "baseline",
+      "original_run_id": "722fb61954db",
+      "schedule_sha": "ab5a478bf9ca9b0d",
+      "energy_source_file": "sources/results_primary_merged.json",
+      "energy_source_pointer": "/rows/0/baseline/energy_kwh",
+      "volume_source_file": "sources/q4_pumping_balance/replay_results.json",
+      "volume_source_pointer": "/rows/0/base/pumped_m3",
+      "replay_metadata_pointer": "/meta",
+      "SEC_formula": "original_energy_kwh / posthoc_pumped_m3",
+      "output_file": "baseline_records_84.csv"
+    },
+    {
+      "date": "2020-01-12",
+      "arm": "llm",
+      "original_run_id": "722fb61954db",
+      "schedule_sha": "f5cc24ca68f52b3a",
+      "energy_source_file": "sources/results_primary_merged.json",
+      "energy_source_pointer": "/rows/0/arms/llm/selected/energy_kwh",
+      "volume_source_file": "sources/q4_pumping_balance/replay_results.json",
+      "volume_source_pointer": "/rows/0/llm/pumped_m3",
+      "replay_metadata_pointer": "/meta",
+      "SEC_formula": "original_energy_kwh / posthoc_pumped_m3",
+      "output_file": "llm_selected_records_84.csv"
+    },
+    {
+      "date": "2020-01-13",
+      "arm": "baseline",
+      "original_run_id": "722fb61954db",
+      "schedule_sha": "ab5a478bf9ca9b0d",
+      "energy_source_file": "sources/results_primary_merged.json",
+      "energy_source_pointer": "/rows/1/baseline/energy_kwh",
+      "volume_source_file": "sources/q4_pumping_balance/replay_results.json",
+      "volume_source_pointer": "/rows/1/base/pumped_m3",
+      "replay_metadata_pointer": "/meta",
+      "SEC_formula": "original_energy_kwh / posthoc_pumped_m3",
+      "output_file": "baseline_records_84.csv"
+    },
+    {
+      "date": "2020-01-13",
+      "arm": "llm",
+      "original_run_id": "722fb61954db",
+      "schedule_sha": "c387a298fbae77a1",
+      "energy_source_file": "sources/results_primary_merged.json",
+      "energy_source_pointer": "/rows/1/arms/llm/selected/energy_kwh",
+      "volume_source_file": "sources/q4_pumping_balance/replay_results.json",
+      "volume_source_pointer": "/rows/1/llm/pumped_m3",
+      "replay_metadata_pointer": "/meta",
+      "SEC_formula": "original_energy_kwh / posthoc_pumped_m3",
+      "output_file": "llm_selected_records_84.csv"
+    },
+    {
+      "date": "2020-01-14",
+      "arm": "baseline",
+      "original_run_id": "722fb61954db",
+      "schedule_sha": "5ce31515ed0d1a20",
+      "energy_source_file": "sources/results_primary_merged.json",
+      "energy_source_pointer": "/rows/2/baseline/energy_kwh",
+      "volume_source_file": "sources/q4_pumping_balance/replay_results.json",
+      "volume_source_pointer": "/rows/2/base/pumped_m3",
+      "replay_metadata_pointer": "/meta",
+      "SEC_formula": "original_energy_kwh / posthoc_pumped_m3",
+      "output_file": "baseline_records_84.csv"
+    },
+    {
+      "date": "2020-01-14",
+      "arm": "llm",
+      "original_run_id": "722fb61954db",
+      "schedule_sha": "3c92fe550877845a",
+      "energy_source_file": "sources/results_primary_merged.json",
+      "energy_source_pointer": "/rows/2/arms/llm/selected/energy_kwh",
+      "volume_source_file": "sources/q4_pumping_balance/replay_results.json",
+      "volume_source_pointer": "/rows/2/llm/pumped_m3",
+      "replay_metadata_pointer": "/meta",
+      "SEC_formula": "original_energy_kwh / posthoc_pumped_m3",
+      "output_file": "llm_selected_records_84.csv"
+    },
+    {
+      "date": "2020-01-15",
+      "arm": "baseline",
+      "original_run_id": "722fb61954db",
+      "schedule_sha": "be2554ac9aafed00",
+      "energy_source_file": "sources/results_primary_merged.json",
+      "energy_source_pointer": "/rows/3/baseline/energy_kwh",
+      "volume_source_file": "sources/q4_pumping_balance/replay_results.json",
+      "volume_source_pointer": "/rows/3/base/pumped_m3",
+      "replay_metadata_pointer": "/meta",
+      "SEC_formula": "original_energy_kwh / posthoc_pumped_m3",
+      "output_file": "baseline_records_84.csv"
+    },
+    {
+      "date": "2020-01-15",
+      "arm": "llm",
+      "original_run_id": "722fb61954db",
+      "schedule_sha": "348cb18e6c8e66ed",
+      "energy_source_file": "sources/results_primary_merged.json",
+      "energy_source_pointer": "/rows/3/arms/llm/selected/energy_kwh",
+      "volume_source_file": "sources/q4_pumping_balance/replay_results.json",
+      "volume_source_pointer": "/rows/3/llm/pumped_m3",
+      "replay_metadata_pointer": "/meta",
+      "SEC_formula": "original_energy_kwh / posthoc_pumped_m3",
+      "output_file": "llm_selected_records_84.csv"
+    },
+    {
+      "date": "2020-01-16",
+      "arm": "baseline",
+      "original_run_id": "722fb61954db",
+      "schedule_sha": "a4da2059e730b0ae",
+      "energy_source_file": "sources/results_primary_merged.json",
+      "energy_source_pointer": "/rows/4/baseline/energy_kwh",
+      "volume_source_file": "sources/q4_pumping_balance/replay_results.json",
+      "volume_source_pointer": "/rows/4/base/pumped_m3",
+      "replay_metadata_pointer": "/meta",
+      "SEC_formula": "original_energy_kwh / posthoc_pumped_m3",
+      "output_file": "baseline_records_84.csv"
+    },
+    {
+      "date": "2020-01-16",
+      "arm": "llm",
+      "original_run_id": "722fb61954db",
+      "schedule_sha": "b70eebf5829ceb09",
+      "energy_source_file": "sources/results_primary_merged.json",
+      "energy_source_pointer": "/rows/4/arms/llm/selected/energy_kwh",
+      "volume_source_file": "sources/q4_pumping_balance/replay_results.json",
+      "volume_source_pointer": "/rows/4/llm/pumped_m3",
+      "replay_metadata_pointer": "/meta",
+      "SEC_formula": "original_energy_kwh / posthoc_pumped_m3",
+      "output_file": "llm_selected_records_84.csv"
+    },
+    {
+      "date": "2020-01-17",
+      "arm": "baseline",
+      "original_run_id": "722fb61954db",
+      "schedule_sha": "38d7749132ef52d6",
+      "energy_source_file": "sources/results_primary_merged.json",
+      "energy_source_pointer": "/rows/5/baseline/energy_kwh",
+      "volume_source_file": "sources/q4_pumping_balance/replay_results.json",
+      "volume_source_pointer": "/rows/5/base/pumped_m3",
+      "replay_metadata_pointer": "/meta",
+      "SEC_formula": "original_energy_kwh / posthoc_pumped_m3",
+      "output_file": "baseline_records_84.csv"
+    },
+    {
+      "date": "2020-01-17",
+      "arm": "llm",
+      "original_run_id": "722fb61954db",
+      "schedule_sha": "54d2d2d61fa303f4",
+      "energy_source_file": "sources/results_primary_merged.json",
+      "energy_source_pointer": "/rows/5/arms/llm/selected/energy_kwh",
+      "volume_source_file": "sources/q4_pumping_balance/replay_results.json",
+      "volume_source_pointer": "/rows/5/llm/pumped_m3",
+      "replay_metadata_pointer": "/meta",
+      "SEC_formula": "original_energy_kwh / posthoc_pumped_m3",
+      "output_file": "llm_selected_records_84.csv"
+    },
+    {
+      "date": "2020-01-18",
+      "arm": "baseline",
+      "original_run_id": "722fb61954db",
+      "schedule_sha": "2b0ce4933bec6afe",
+      "energy_source_file": "sources/results_primary_merged.json",
+      "energy_source_pointer": "/rows/6/baseline/energy_kwh",
+      "volume_source_file": "sources/q4_pumping_balance/replay_results.json",
+      "volume_source_pointer": "/rows/6/base/pumped_m3",
+      "replay_metadata_pointer": "/meta",
+      "SEC_formula": "original_energy_kwh / posthoc_pumped_m3",
+      "output_file": "baseline_records_84.csv"
+    },
+    {
+      "date": "2020-01-18",
+      "arm": "llm",
+      "original_run_id": "722fb61954db",
+      "schedule_sha": "44c64c6d24464b20",
+      "energy_source_file": "sources/results_primary_merged.json",
+      "energy_source_pointer": "/rows/6/arms/llm/selected/energy_kwh",
+      "volume_source_file": "sources/q4_pumping_balance/replay_results.json",
+      "volume_source_pointer": "/rows/6/llm/pumped_m3",
+      "replay_metadata_pointer": "/meta",
+      "SEC_formula": "original_energy_kwh / posthoc_pumped_m3",
+      "output_file": "llm_selected_records_84.csv"
+    },
+    {
+      "date": "2020-02-12",
+      "arm": "baseline",
+      "original_run_id": "722fb61954db",
+      "schedule_sha": "e0ff5c2cc26d6105",
+      "energy_source_file": "sources/results_primary_merged.json",
+      "energy_source_pointer": "/rows/7/baseline/energy_kwh",
+      "volume_source_file": "sources/q4_pumping_balance/replay_results.json",
+      "volume_source_pointer": "/rows/7/base/pumped_m3",
+      "replay_metadata_pointer": "/meta",
+      "SEC_formula": "original_energy_kwh / posthoc_pumped_m3",
+      "output_file": "baseline_records_84.csv"
+    },
+    {
+      "date": "2020-02-12",
+      "arm": "llm",
+      "original_run_id": "722fb61954db",
+      "schedule_sha": "7af8b871e563bb15",
+      "energy_source_file": "sources/results_primary_merged.json",
+      "energy_source_pointer": "/rows/7/arms/llm/selected/energy_kwh",
+      "volume_source_file": "sources/q4_pumping_balance/replay_results.json",
+      "volume_source_pointer": "/rows/7/llm/pumped_m3",
+      "replay_metadata_pointer": "/meta",
+      "SEC_formula": "original_energy_kwh / posthoc_pumped_m3",
+      "output_file": "llm_selected_records_84.csv"
+    },
+    {
+      "date": "2020-02-13",
+      "arm": "baseline",
+      "original_run_id": "722fb61954db",
+      "schedule_sha": "2fa173092f54f8b0",
+      "energy_source_file": "sources/results_primary_merged.json",
+      "energy_source_pointer": "/rows/8/baseline/energy_kwh",
+      "volume_source_file": "sources/q4_pumping_balance/replay_results.json",
+      "volume_source_pointer": "/rows/8/base/pumped_m3",
+      "replay_metadata_pointer": "/meta",
+      "SEC_formula": "original_energy_kwh / posthoc_pumped_m3",
+      "output_file": "baseline_records_84.csv"
+    },
+    {
+      "date": "2020-02-13",
+      "arm": "llm",
+      "original_run_id": "722fb61954db",
+      "schedule_sha": "386f4a4ee932eb67",
+      "energy_source_file": "sources/results_primary_merged.json",
+      "energy_source_pointer": "/rows/8/arms/llm/selected/energy_kwh",
+      "volume_source_file": "sources/q4_pumping_balance/replay_results.json",
+      "volume_source_pointer": "/rows/8/llm/pumped_m3",
+      "replay_metadata_pointer": "/meta",
+      "SEC_formula": "original_energy_kwh / posthoc_pumped_m3",
+      "output_file": "llm_selected_records_84.csv"
+    },
+    {
+      "date": "2020-02-14",
+      "arm": "baseline",
+      "original_run_id": "722fb61954db",
+      "schedule_sha": "05b702cde33fcfa4",
+      "energy_source_file": "sources/results_primary_merged.json",
+      "energy_source_pointer": "/rows/9/baseline/energy_kwh",
+      "volume_source_file": "sources/q4_pumping_balance/replay_results.json",
+      "volume_source_pointer": "/rows/9/base/pumped_m3",
+      "replay_metadata_pointer": "/meta",
+      "SEC_formula": "original_energy_kwh / posthoc_pumped_m3",
+      "output_file": "baseline_records_84.csv"
+    },
+    {
+      "date": "2020-02-14",
+      "arm": "llm",
+      "original_run_id": "722fb61954db",
+      "schedule_sha": "81b213480f8a1044",
+      "energy_source_file": "sources/results_primary_merged.json",
+      "energy_source_pointer": "/rows/9/arms/llm/selected/energy_kwh",
+      "volume_source_file": "sources/q4_pumping_balance/replay_results.json",
+      "volume_source_pointer": "/rows/9/llm/pumped_m3",
+      "replay_metadata_pointer": "/meta",
+      "SEC_formula": "original_energy_kwh / posthoc_pumped_m3",
+      "output_file": "llm_selected_records_84.csv"
+    },
+    {
+      "date": "2020-02-15",
+      "arm": "baseline",
+      "original_run_id": "722fb61954db",
+      "schedule_sha": "78fce4ff3b9ea9ef",
+      "energy_source_file": "sources/results_primary_merged.json",
+      "energy_source_pointer": "/rows/10/baseline/energy_kwh",
+      "volume_source_file": "sources/q4_pumping_balance/replay_results.json",
+      "volume_source_pointer": "/rows/10/base/pumped_m3",
+      "replay_metadata_pointer": "/meta",
+      "SEC_formula": "original_energy_kwh / posthoc_pumped_m3",
+      "output_file": "baseline_records_84.csv"
+    },
+    {
+      "date": "2020-02-15",
+      "arm": "llm",
+      "original_run_id": "722fb61954db",
+      "schedule_sha": "bca5017b876fe85f",
+      "energy_source_file": "sources/results_primary_merged.json",
+      "energy_source_pointer": "/rows/10/arms/llm/selected/energy_kwh",
+      "volume_source_file": "sources/q4_pumping_balance/replay_results.json",
+      "volume_source_pointer": "/rows/10/llm/pumped_m3",
+      "replay_metadata_pointer": "/meta",
+      "SEC_formula": "original_energy_kwh / posthoc_pumped_m3",
+      "output_file": "llm_selected_records_84.csv"
+    },
+    {
+      "date": "2020-02-16",
+      "arm": "baseline",
+      "original_run_id": "722fb61954db",
+      "schedule_sha": "4e9b0b61fe5d3d33",
+      "energy_source_file": "sources/results_primary_merged.json",
+      "energy_source_pointer": "/rows/11/baseline/energy_kwh",
+      "volume_source_file": "sources/q4_pumping_balance/replay_results.json",
+      "volume_source_pointer": "/rows/11/base/pumped_m3",
+      "replay_metadata_pointer": "/meta",
+      "SEC_formula": "original_energy_kwh / posthoc_pumped_m3",
+      "output_file": "baseline_records_84.csv"
+    },
+    {
+      "date": "2020-02-16",
+      "arm": "llm",
+      "original_run_id": "722fb61954db",
+      "schedule_sha": "7f95367b86856cbc",
+      "energy_source_file": "sources/results_primary_merged.json",
+      "energy_source_pointer": "/rows/11/arms/llm/selected/energy_kwh",
+      "volume_source_file": "sources/q4_pumping_balance/replay_results.json",
+      "volume_source_pointer": "/rows/11/llm/pumped_m3",
+      "replay_metadata_pointer": "/meta",
+      "SEC_formula": "original_energy_kwh / posthoc_pumped_m3",
+      "output_file": "llm_selected_records_84.csv"
+    },
+    {
+      "date": "2020-02-17",
+      "arm": "baseline",
+      "original_run_id": "722fb61954db",
+      "schedule_sha": "89969c9787ae81fe",
+      "energy_source_file": "sources/results_primary_merged.json",
+      "energy_source_pointer": "/rows/12/baseline/energy_kwh",
+      "volume_source_file": "sources/q4_pumping_balance/replay_results.json",
+      "volume_source_pointer": "/rows/12/base/pumped_m3",
+      "replay_metadata_pointer": "/meta",
+      "SEC_formula": "original_energy_kwh / posthoc_pumped_m3",
+      "output_file": "baseline_records_84.csv"
+    },
+    {
+      "date": "2020-02-17",
+      "arm": "llm",
+      "original_run_id": "722fb61954db",
+      "schedule_sha": "7518b9076b24ac43",
+      "energy_source_file": "sources/results_primary_merged.json",
+      "energy_source_pointer": "/rows/12/arms/llm/selected/energy_kwh",
+      "volume_source_file": "sources/q4_pumping_balance/replay_results.json",
+      "volume_source_pointer": "/rows/12/llm/pumped_m3",
+      "replay_metadata_pointer": "/meta",
+      "SEC_formula": "original_energy_kwh / posthoc_pumped_m3",
+      "output_file": "llm_selected_records_84.csv"
+    },
+    {
+      "date": "2020-02-18",
+      "arm": "baseline",
+      "original_run_id": "722fb61954db",
+      "schedule_sha": "14456dd542084b80",
+      "energy_source_file": "sources/results_primary_merged.json",
+      "energy_source_pointer": "/rows/13/baseline/energy_kwh",
+      "volume_source_file": "sources/q4_pumping_balance/replay_results.json",
+      "volume_source_pointer": "/rows/13/base/pumped_m3",
+      "replay_metadata_pointer": "/meta",
+      "SEC_formula": "original_energy_kwh / posthoc_pumped_m3",
+      "output_file": "baseline_records_84.csv"
+    },
+    {
+      "date": "2020-02-18",
+      "arm": "llm",
+      "original_run_id": "722fb61954db",
+      "schedule_sha": "e503b019191cd6d0",
+      "energy_source_file": "sources/results_primary_merged.json",
+      "energy_source_pointer": "/rows/13/arms/llm/selected/energy_kwh",
+      "volume_source_file": "sources/q4_pumping_balance/replay_results.json",
+      "volume_source_pointer": "/rows/13/llm/pumped_m3",
+      "replay_metadata_pointer": "/meta",
+      "SEC_formula": "original_energy_kwh / posthoc_pumped_m3",
+      "output_file": "llm_selected_records_84.csv"
+    },
+    {
+      "date": "2020-03-12",
+      "arm": "baseline",
+      "original_run_id": "722fb61954db",
+      "schedule_sha": "9a9a25ab24b885bd",
+      "energy_source_file": "sources/results_primary_merged.json",
+      "energy_source_pointer": "/rows/14/baseline/energy_kwh",
+      "volume_source_file": "sources/q4_pumping_balance/replay_results.json",
+      "volume_source_pointer": "/rows/14/base/pumped_m3",
+      "replay_metadata_pointer": "/meta",
+      "SEC_formula": "original_energy_kwh / posthoc_pumped_m3",
+      "output_file": "baseline_records_84.csv"
+    },
+    {
+      "date": "2020-03-12",
+      "arm": "llm",
+      "original_run_id": "722fb61954db",
+      "schedule_sha": "78d6891682ede947",
+      "energy_source_file": "sources/results_primary_merged.json",
+      "energy_source_pointer": "/rows/14/arms/llm/selected/energy_kwh",
+      "volume_source_file": "sources/q4_pumping_balance/replay_results.json",
+      "volume_source_pointer": "/rows/14/llm/pumped_m3",
+      "replay_metadata_pointer": "/meta",
+      "SEC_formula": "original_energy_kwh / posthoc_pumped_m3",
+      "output_file": "llm_selected_records_84.csv"
+    },
+    {
+      "date": "2020-03-13",
+      "arm": "baseline",
+      "original_run_id": "722fb61954db",
+      "schedule_sha": "569d7e168cb7c5f7",
+      "energy_source_file": "sources/results_primary_merged.json",
+      "energy_source_pointer": "/rows/15/baseline/energy_kwh",
+      "volume_source_file": "sources/q4_pumping_balance/replay_results.json",
+      "volume_source_pointer": "/rows/15/base/pumped_m3",
+      "replay_metadata_pointer": "/meta",
+      "SEC_formula": "original_energy_kwh / posthoc_pumped_m3",
+      "output_file": "baseline_records_84.csv"
+    },
+    {
+      "date": "2020-03-13",
+      "arm": "llm",
+      "original_run_id": "722fb61954db",
+      "schedule_sha": "9766bf14d9dc8b64",
+      "energy_source_file": "sources/results_primary_merged.json",
+      "energy_source_pointer": "/rows/15/arms/llm/selected/energy_kwh",
+      "volume_source_file": "sources/q4_pumping_balance/replay_results.json",
+      "volume_source_pointer": "/rows/15/llm/pumped_m3",
+      "replay_metadata_pointer": "/meta",
+      "SEC_formula": "original_energy_kwh / posthoc_pumped_m3",
+      "output_file": "llm_selected_records_84.csv"
+    },
+    {
+      "date": "2020-03-14",
+      "arm": "baseline",
+      "original_run_id": "722fb61954db",
+      "schedule_sha": "e045330c2400bbf0",
+      "energy_source_file": "sources/results_primary_merged.json",
+      "energy_source_pointer": "/rows/16/baseline/energy_kwh",
+      "volume_source_file": "sources/q4_pumping_balance/replay_results.json",
+      "volume_source_pointer": "/rows/16/base/pumped_m3",
+      "replay_metadata_pointer": "/meta",
+      "SEC_formula": "original_energy_kwh / posthoc_pumped_m3",
+      "output_file": "baseline_records_84.csv"
+    },
+    {
+      "date": "2020-03-14",
+      "arm": "llm",
+      "original_run_id": "722fb61954db",
+      "schedule_sha": "5fa55407d53029d8",
+      "energy_source_file": "sources/results_primary_merged.json",
+      "energy_source_pointer": "/rows/16/arms/llm/selected/energy_kwh",
+      "volume_source_file": "sources/q4_pumping_balance/replay_results.json",
+      "volume_source_pointer": "/rows/16/llm/pumped_m3",
+      "replay_metadata_pointer": "/meta",
+      "SEC_formula": "original_energy_kwh / posthoc_pumped_m3",
+      "output_file": "llm_selected_records_84.csv"
+    },
+    {
+      "date": "2020-03-15",
+      "arm": "baseline",
+      "original_run_id": "722fb61954db",
+      "schedule_sha": "ab5a478bf9ca9b0d",
+      "energy_source_file": "sources/results_primary_merged.json",
+      "energy_source_pointer": "/rows/17/baseline/energy_kwh",
+      "volume_source_file": "sources/q4_pumping_balance/replay_results.json",
+      "volume_source_pointer": "/rows/17/base/pumped_m3",
+      "replay_metadata_pointer": "/meta",
+      "SEC_formula": "original_energy_kwh / posthoc_pumped_m3",
+      "output_file": "baseline_records_84.csv"
+    },
+    {
+      "date": "2020-03-15",
+      "arm": "llm",
+      "original_run_id": "722fb61954db",
+      "schedule_sha": "9537e0ceb62ed7b2",
+      "energy_source_file": "sources/results_primary_merged.json",
+      "energy_source_pointer": "/rows/17/arms/llm/selected/energy_kwh",
+      "volume_source_file": "sources/q4_pumping_balance/replay_results.json",
+      "volume_source_pointer": "/rows/17/llm/pumped_m3",
+      "replay_metadata_pointer": "/meta",
+      "SEC_formula": "original_energy_kwh / posthoc_pumped_m3",
+      "output_file": "llm_selected_records_84.csv"
+    },
+    {
+      "date": "2020-03-16",
+      "arm": "baseline",
+      "original_run_id": "722fb61954db",
+      "schedule_sha": "fff4e63b099d6d31",
+      "energy_source_file": "sources/results_primary_merged.json",
+      "energy_source_pointer": "/rows/18/baseline/energy_kwh",
+      "volume_source_file": "sources/q4_pumping_balance/replay_results.json",
+      "volume_source_pointer": "/rows/18/base/pumped_m3",
+      "replay_metadata_pointer": "/meta",
+      "SEC_formula": "original_energy_kwh / posthoc_pumped_m3",
+      "output_file": "baseline_records_84.csv"
+    },
+    {
+      "date": "2020-03-16",
+      "arm": "llm",
+      "original_run_id": "722fb61954db",
+      "schedule_sha": "834b6f60cc4a1746",
+      "energy_source_file": "sources/results_primary_merged.json",
+      "energy_source_pointer": "/rows/18/arms/llm/selected/energy_kwh",
+      "volume_source_file": "sources/q4_pumping_balance/replay_results.json",
+      "volume_source_pointer": "/rows/18/llm/pumped_m3",
+      "replay_metadata_pointer": "/meta",
+      "SEC_formula": "original_energy_kwh / posthoc_pumped_m3",
+      "output_file": "llm_selected_records_84.csv"
+    },
+    {
+      "date": "2020-03-17",
+      "arm": "baseline",
+      "original_run_id": "722fb61954db",
+      "schedule_sha": "5e0b7d8ab73f0cc9",
+      "energy_source_file": "sources/results_primary_merged.json",
+      "energy_source_pointer": "/rows/19/baseline/energy_kwh",
+      "volume_source_file": "sources/q4_pumping_balance/replay_results.json",
+      "volume_source_pointer": "/rows/19/base/pumped_m3",
+      "replay_metadata_pointer": "/meta",
+      "SEC_formula": "original_energy_kwh / posthoc_pumped_m3",
+      "output_file": "baseline_records_84.csv"
+    },
+    {
+      "date": "2020-03-17",
+      "arm": "llm",
+      "original_run_id": "722fb61954db",
+      "schedule_sha": "5dd4f72f12e2f5ef",
+      "energy_source_file": "sources/results_primary_merged.json",
+      "energy_source_pointer": "/rows/19/arms/llm/selected/energy_kwh",
+      "volume_source_file": "sources/q4_pumping_balance/replay_results.json",
+      "volume_source_pointer": "/rows/19/llm/pumped_m3",
+      "replay_metadata_pointer": "/meta",
+      "SEC_formula": "original_energy_kwh / posthoc_pumped_m3",
+      "output_file": "llm_selected_records_84.csv"
+    },
+    {
+      "date": "2020-03-18",
+      "arm": "baseline",
+      "original_run_id": "deefa28a47e6",
+      "schedule_sha": "2b0ce4933bec6afe",
+      "energy_source_file": "sources/results_primary_merged.json",
+      "energy_source_pointer": "/rows/20/baseline/energy_kwh",
+      "volume_source_file": "sources/q4_pumping_balance/replay_results.json",
+      "volume_source_pointer": "/rows/20/base/pumped_m3",
+      "replay_metadata_pointer": "/meta",
+      "SEC_formula": "original_energy_kwh / posthoc_pumped_m3",
+      "output_file": "baseline_records_84.csv"
+    },
+    {
+      "date": "2020-03-18",
+      "arm": "llm",
+      "original_run_id": "deefa28a47e6",
+      "schedule_sha": "149a2d5249d4015d",
+      "energy_source_file": "sources/results_primary_merged.json",
+      "energy_source_pointer": "/rows/20/arms/llm/selected/energy_kwh",
+      "volume_source_file": "sources/q4_pumping_balance/replay_results.json",
+      "volume_source_pointer": "/rows/20/llm/pumped_m3",
+      "replay_metadata_pointer": "/meta",
+      "SEC_formula": "original_energy_kwh / posthoc_pumped_m3",
+      "output_file": "llm_selected_records_84.csv"
+    },
+    {
+      "date": "2020-04-12",
+      "arm": "baseline",
+      "original_run_id": "deefa28a47e6",
+      "schedule_sha": "e93835394ce95950",
+      "energy_source_file": "sources/results_primary_merged.json",
+      "energy_source_pointer": "/rows/21/baseline/energy_kwh",
+      "volume_source_file": "sources/q4_pumping_balance/replay_results.json",
+      "volume_source_pointer": "/rows/21/base/pumped_m3",
+      "replay_metadata_pointer": "/meta",
+      "SEC_formula": "original_energy_kwh / posthoc_pumped_m3",
+      "output_file": "baseline_records_84.csv"
+    },
+    {
+      "date": "2020-04-12",
+      "arm": "llm",
+      "original_run_id": "deefa28a47e6",
+      "schedule_sha": "4e9b864021a62527",
+      "energy_source_file": "sources/results_primary_merged.json",
+      "energy_source_pointer": "/rows/21/arms/llm/selected/energy_kwh",
+      "volume_source_file": "sources/q4_pumping_balance/replay_results.json",
+      "volume_source_pointer": "/rows/21/llm/pumped_m3",
+      "replay_metadata_pointer": "/meta",
+      "SEC_formula": "original_energy_kwh / posthoc_pumped_m3",
+      "output_file": "llm_selected_records_84.csv"
+    },
+    {
+      "date": "2020-04-13",
+      "arm": "baseline",
+      "original_run_id": "deefa28a47e6",
+      "schedule_sha": "a91c2ca1c3fc128a",
+      "energy_source_file": "sources/results_primary_merged.json",
+      "energy_source_pointer": "/rows/22/baseline/energy_kwh",
+      "volume_source_file": "sources/q4_pumping_balance/replay_results.json",
+      "volume_source_pointer": "/rows/22/base/pumped_m3",
+      "replay_metadata_pointer": "/meta",
+      "SEC_formula": "original_energy_kwh / posthoc_pumped_m3",
+      "output_file": "baseline_records_84.csv"
+    },
+    {
+      "date": "2020-04-13",
+      "arm": "llm",
+      "original_run_id": "deefa28a47e6",
+      "schedule_sha": "f2691ba9f91d2ed8",
+      "energy_source_file": "sources/results_primary_merged.json",
+      "energy_source_pointer": "/rows/22/arms/llm/selected/energy_kwh",
+      "volume_source_file": "sources/q4_pumping_balance/replay_results.json",
+      "volume_source_pointer": "/rows/22/llm/pumped_m3",
+      "replay_metadata_pointer": "/meta",
+      "SEC_formula": "original_energy_kwh / posthoc_pumped_m3",
+      "output_file": "llm_selected_records_84.csv"
+    },
+    {
+      "date": "2020-04-14",
+      "arm": "baseline",
+      "original_run_id": "deefa28a47e6",
+      "schedule_sha": "a7776ef3e1034aca",
+      "energy_source_file": "sources/results_primary_merged.json",
+      "energy_source_pointer": "/rows/23/baseline/energy_kwh",
+      "volume_source_file": "sources/q4_pumping_balance/replay_results.json",
+      "volume_source_pointer": "/rows/23/base/pumped_m3",
+      "replay_metadata_pointer": "/meta",
+      "SEC_formula": "original_energy_kwh / posthoc_pumped_m3",
+      "output_file": "baseline_records_84.csv"
+    },
+    {
+      "date": "2020-04-14",
+      "arm": "llm",
+      "original_run_id": "deefa28a47e6",
+      "schedule_sha": "d3d56fa82a00d69b",
+      "energy_source_file": "sources/results_primary_merged.json",
+      "energy_source_pointer": "/rows/23/arms/llm/selected/energy_kwh",
+      "volume_source_file": "sources/q4_pumping_balance/replay_results.json",
+      "volume_source_pointer": "/rows/23/llm/pumped_m3",
+      "replay_metadata_pointer": "/meta",
+      "SEC_formula": "original_energy_kwh / posthoc_pumped_m3",
+      "output_file": "llm_selected_records_84.csv"
+    },
+    {
+      "date": "2020-04-15",
+      "arm": "baseline",
+      "original_run_id": "deefa28a47e6",
+      "schedule_sha": "583ab0f699fadbfa",
+      "energy_source_file": "sources/results_primary_merged.json",
+      "energy_source_pointer": "/rows/24/baseline/energy_kwh",
+      "volume_source_file": "sources/q4_pumping_balance/replay_results.json",
+      "volume_source_pointer": "/rows/24/base/pumped_m3",
+      "replay_metadata_pointer": "/meta",
+      "SEC_formula": "original_energy_kwh / posthoc_pumped_m3",
+      "output_file": "baseline_records_84.csv"
+    },
+    {
+      "date": "2020-04-15",
+      "arm": "llm",
+      "original_run_id": "deefa28a47e6",
+      "schedule_sha": "34ac88cded38cf13",
+      "energy_source_file": "sources/results_primary_merged.json",
+      "energy_source_pointer": "/rows/24/arms/llm/selected/energy_kwh",
+      "volume_source_file": "sources/q4_pumping_balance/replay_results.json",
+      "volume_source_pointer": "/rows/24/llm/pumped_m3",
+      "replay_metadata_pointer": "/meta",
+      "SEC_formula": "original_energy_kwh / posthoc_pumped_m3",
+      "output_file": "llm_selected_records_84.csv"
+    },
+    {
+      "date": "2020-04-16",
+      "arm": "baseline",
+      "original_run_id": "deefa28a47e6",
+      "schedule_sha": "2129723ce7d322c2",
+      "energy_source_file": "sources/results_primary_merged.json",
+      "energy_source_pointer": "/rows/25/baseline/energy_kwh",
+      "volume_source_file": "sources/q4_pumping_balance/replay_results.json",
+      "volume_source_pointer": "/rows/25/base/pumped_m3",
+      "replay_metadata_pointer": "/meta",
+      "SEC_formula": "original_energy_kwh / posthoc_pumped_m3",
+      "output_file": "baseline_records_84.csv"
+    },
+    {
+      "date": "2020-04-16",
+      "arm": "llm",
+      "original_run_id": "deefa28a47e6",
+      "schedule_sha": "d8f68b0ec44bd6c4",
+      "energy_source_file": "sources/results_primary_merged.json",
+      "energy_source_pointer": "/rows/25/arms/llm/selected/energy_kwh",
+      "volume_source_file": "sources/q4_pumping_balance/replay_results.json",
+      "volume_source_pointer": "/rows/25/llm/pumped_m3",
+      "replay_metadata_pointer": "/meta",
+      "SEC_formula": "original_energy_kwh / posthoc_pumped_m3",
+      "output_file": "llm_selected_records_84.csv"
+    },
+    {
+      "date": "2020-04-17",
+      "arm": "baseline",
+      "original_run_id": "deefa28a47e6",
+      "schedule_sha": "bcff33033e589af1",
+      "energy_source_file": "sources/results_primary_merged.json",
+      "energy_source_pointer": "/rows/26/baseline/energy_kwh",
+      "volume_source_file": "sources/q4_pumping_balance/replay_results.json",
+      "volume_source_pointer": "/rows/26/base/pumped_m3",
+      "replay_metadata_pointer": "/meta",
+      "SEC_formula": "original_energy_kwh / posthoc_pumped_m3",
+      "output_file": "baseline_records_84.csv"
+    },
+    {
+      "date": "2020-04-17",
+      "arm": "llm",
+      "original_run_id": "deefa28a47e6",
+      "schedule_sha": "29d3136ff7d1da1e",
+      "energy_source_file": "sources/results_primary_merged.json",
+      "energy_source_pointer": "/rows/26/arms/llm/selected/energy_kwh",
+      "volume_source_file": "sources/q4_pumping_balance/replay_results.json",
+      "volume_source_pointer": "/rows/26/llm/pumped_m3",
+      "replay_metadata_pointer": "/meta",
+      "SEC_formula": "original_energy_kwh / posthoc_pumped_m3",
+      "output_file": "llm_selected_records_84.csv"
+    },
+    {
+      "date": "2020-04-18",
+      "arm": "baseline",
+      "original_run_id": "deefa28a47e6",
+      "schedule_sha": "bcff33033e589af1",
+      "energy_source_file": "sources/results_primary_merged.json",
+      "energy_source_pointer": "/rows/27/baseline/energy_kwh",
+      "volume_source_file": "sources/q4_pumping_balance/replay_results.json",
+      "volume_source_pointer": "/rows/27/base/pumped_m3",
+      "replay_metadata_pointer": "/meta",
+      "SEC_formula": "original_energy_kwh / posthoc_pumped_m3",
+      "output_file": "baseline_records_84.csv"
+    },
+    {
+      "date": "2020-04-18",
+      "arm": "llm",
+      "original_run_id": "deefa28a47e6",
+      "schedule_sha": "fb7b7817e15f3418",
+      "energy_source_file": "sources/results_primary_merged.json",
+      "energy_source_pointer": "/rows/27/arms/llm/selected/energy_kwh",
+      "volume_source_file": "sources/q4_pumping_balance/replay_results.json",
+      "volume_source_pointer": "/rows/27/llm/pumped_m3",
+      "replay_metadata_pointer": "/meta",
+      "SEC_formula": "original_energy_kwh / posthoc_pumped_m3",
+      "output_file": "llm_selected_records_84.csv"
+    },
+    {
+      "date": "2020-05-12",
+      "arm": "baseline",
+      "original_run_id": "deefa28a47e6",
+      "schedule_sha": "fff4e63b099d6d31",
+      "energy_source_file": "sources/results_primary_merged.json",
+      "energy_source_pointer": "/rows/28/baseline/energy_kwh",
+      "volume_source_file": "sources/q4_pumping_balance/replay_results.json",
+      "volume_source_pointer": "/rows/28/base/pumped_m3",
+      "replay_metadata_pointer": "/meta",
+      "SEC_formula": "original_energy_kwh / posthoc_pumped_m3",
+      "output_file": "baseline_records_84.csv"
+    },
+    {
+      "date": "2020-05-12",
+      "arm": "llm",
+      "original_run_id": "deefa28a47e6",
+      "schedule_sha": "3c2af90b00c02303",
+      "energy_source_file": "sources/results_primary_merged.json",
+      "energy_source_pointer": "/rows/28/arms/llm/selected/energy_kwh",
+      "volume_source_file": "sources/q4_pumping_balance/replay_results.json",
+      "volume_source_pointer": "/rows/28/llm/pumped_m3",
+      "replay_metadata_pointer": "/meta",
+      "SEC_formula": "original_energy_kwh / posthoc_pumped_m3",
+      "output_file": "llm_selected_records_84.csv"
+    },
+    {
+      "date": "2020-05-13",
+      "arm": "baseline",
+      "original_run_id": "deefa28a47e6",
+      "schedule_sha": "deafd83e3b04759d",
+      "energy_source_file": "sources/results_primary_merged.json",
+      "energy_source_pointer": "/rows/29/baseline/energy_kwh",
+      "volume_source_file": "sources/q4_pumping_balance/replay_results.json",
+      "volume_source_pointer": "/rows/29/base/pumped_m3",
+      "replay_metadata_pointer": "/meta",
+      "SEC_formula": "original_energy_kwh / posthoc_pumped_m3",
+      "output_file": "baseline_records_84.csv"
+    },
+    {
+      "date": "2020-05-13",
+      "arm": "llm",
+      "original_run_id": "deefa28a47e6",
+      "schedule_sha": "980aa57a8cbec3bb",
+      "energy_source_file": "sources/results_primary_merged.json",
+      "energy_source_pointer": "/rows/29/arms/llm/selected/energy_kwh",
+      "volume_source_file": "sources/q4_pumping_balance/replay_results.json",
+      "volume_source_pointer": "/rows/29/llm/pumped_m3",
+      "replay_metadata_pointer": "/meta",
+      "SEC_formula": "original_energy_kwh / posthoc_pumped_m3",
+      "output_file": "llm_selected_records_84.csv"
+    },
+    {
+      "date": "2020-05-14",
+      "arm": "baseline",
+      "original_run_id": "deefa28a47e6",
+      "schedule_sha": "49a0588e484f04c4",
+      "energy_source_file": "sources/results_primary_merged.json",
+      "energy_source_pointer": "/rows/30/baseline/energy_kwh",
+      "volume_source_file": "sources/q4_pumping_balance/replay_results.json",
+      "volume_source_pointer": "/rows/30/base/pumped_m3",
+      "replay_metadata_pointer": "/meta",
+      "SEC_formula": "original_energy_kwh / posthoc_pumped_m3",
+      "output_file": "baseline_records_84.csv"
+    },
+    {
+      "date": "2020-05-14",
+      "arm": "llm",
+      "original_run_id": "deefa28a47e6",
+      "schedule_sha": "8a4c3e33b674d209",
+      "energy_source_file": "sources/results_primary_merged.json",
+      "energy_source_pointer": "/rows/30/arms/llm/selected/energy_kwh",
+      "volume_source_file": "sources/q4_pumping_balance/replay_results.json",
+      "volume_source_pointer": "/rows/30/llm/pumped_m3",
+      "replay_metadata_pointer": "/meta",
+      "SEC_formula": "original_energy_kwh / posthoc_pumped_m3",
+      "output_file": "llm_selected_records_84.csv"
+    },
+    {
+      "date": "2020-05-15",
+      "arm": "baseline",
+      "original_run_id": "deefa28a47e6",
+      "schedule_sha": "18d67b64d1f1dd0f",
+      "energy_source_file": "sources/results_primary_merged.json",
+      "energy_source_pointer": "/rows/31/baseline/energy_kwh",
+      "volume_source_file": "sources/q4_pumping_balance/replay_results.json",
+      "volume_source_pointer": "/rows/31/base/pumped_m3",
+      "replay_metadata_pointer": "/meta",
+      "SEC_formula": "original_energy_kwh / posthoc_pumped_m3",
+      "output_file": "baseline_records_84.csv"
+    },
+    {
+      "date": "2020-05-15",
+      "arm": "llm",
+      "original_run_id": "deefa28a47e6",
+      "schedule_sha": "5638cc7d013981f6",
+      "energy_source_file": "sources/results_primary_merged.json",
+      "energy_source_pointer": "/rows/31/arms/llm/selected/energy_kwh",
+      "volume_source_file": "sources/q4_pumping_balance/replay_results.json",
+      "volume_source_pointer": "/rows/31/llm/pumped_m3",
+      "replay_metadata_pointer": "/meta",
+      "SEC_formula": "original_energy_kwh / posthoc_pumped_m3",
+      "output_file": "llm_selected_records_84.csv"
+    },
+    {
+      "date": "2020-05-16",
+      "arm": "baseline",
+      "original_run_id": "deefa28a47e6",
+      "schedule_sha": "771be390e360d79a",
+      "energy_source_file": "sources/results_primary_merged.json",
+      "energy_source_pointer": "/rows/32/baseline/energy_kwh",
+      "volume_source_file": "sources/q4_pumping_balance/replay_results.json",
+      "volume_source_pointer": "/rows/32/base/pumped_m3",
+      "replay_metadata_pointer": "/meta",
+      "SEC_formula": "original_energy_kwh / posthoc_pumped_m3",
+      "output_file": "baseline_records_84.csv"
+    },
+    {
+      "date": "2020-05-16",
+      "arm": "llm",
+      "original_run_id": "deefa28a47e6",
+      "schedule_sha": "70f73cd2652dca37",
+      "energy_source_file": "sources/results_primary_merged.json",
+      "energy_source_pointer": "/rows/32/arms/llm/selected/energy_kwh",
+      "volume_source_file": "sources/q4_pumping_balance/replay_results.json",
+      "volume_source_pointer": "/rows/32/llm/pumped_m3",
+      "replay_metadata_pointer": "/meta",
+      "SEC_formula": "original_energy_kwh / posthoc_pumped_m3",
+      "output_file": "llm_selected_records_84.csv"
+    },
+    {
+      "date": "2020-05-17",
+      "arm": "baseline",
+      "original_run_id": "deefa28a47e6",
+      "schedule_sha": "ab5a478bf9ca9b0d",
+      "energy_source_file": "sources/results_primary_merged.json",
+      "energy_source_pointer": "/rows/33/baseline/energy_kwh",
+      "volume_source_file": "sources/q4_pumping_balance/replay_results.json",
+      "volume_source_pointer": "/rows/33/base/pumped_m3",
+      "replay_metadata_pointer": "/meta",
+      "SEC_formula": "original_energy_kwh / posthoc_pumped_m3",
+      "output_file": "baseline_records_84.csv"
+    },
+    {
+      "date": "2020-05-17",
+      "arm": "llm",
+      "original_run_id": "deefa28a47e6",
+      "schedule_sha": "1d8658386dbffb48",
+      "energy_source_file": "sources/results_primary_merged.json",
+      "energy_source_pointer": "/rows/33/arms/llm/selected/energy_kwh",
+      "volume_source_file": "sources/q4_pumping_balance/replay_results.json",
+      "volume_source_pointer": "/rows/33/llm/pumped_m3",
+      "replay_metadata_pointer": "/meta",
+      "SEC_formula": "original_energy_kwh / posthoc_pumped_m3",
+      "output_file": "llm_selected_records_84.csv"
+    },
+    {
+      "date": "2020-05-18",
+      "arm": "baseline",
+      "original_run_id": "deefa28a47e6",
+      "schedule_sha": "914db13db493154f",
+      "energy_source_file": "sources/results_primary_merged.json",
+      "energy_source_pointer": "/rows/34/baseline/energy_kwh",
+      "volume_source_file": "sources/q4_pumping_balance/replay_results.json",
+      "volume_source_pointer": "/rows/34/base/pumped_m3",
+      "replay_metadata_pointer": "/meta",
+      "SEC_formula": "original_energy_kwh / posthoc_pumped_m3",
+      "output_file": "baseline_records_84.csv"
+    },
+    {
+      "date": "2020-05-18",
+      "arm": "llm",
+      "original_run_id": "deefa28a47e6",
+      "schedule_sha": "a2bd372ea9f82c6f",
+      "energy_source_file": "sources/results_primary_merged.json",
+      "energy_source_pointer": "/rows/34/arms/llm/selected/energy_kwh",
+      "volume_source_file": "sources/q4_pumping_balance/replay_results.json",
+      "volume_source_pointer": "/rows/34/llm/pumped_m3",
+      "replay_metadata_pointer": "/meta",
+      "SEC_formula": "original_energy_kwh / posthoc_pumped_m3",
+      "output_file": "llm_selected_records_84.csv"
+    },
+    {
+      "date": "2020-06-11",
+      "arm": "baseline",
+      "original_run_id": "deefa28a47e6",
+      "schedule_sha": "20bbd0f8274fa780",
+      "energy_source_file": "sources/results_primary_merged.json",
+      "energy_source_pointer": "/rows/35/baseline/energy_kwh",
+      "volume_source_file": "sources/q4_pumping_balance/replay_results.json",
+      "volume_source_pointer": "/rows/35/base/pumped_m3",
+      "replay_metadata_pointer": "/meta",
+      "SEC_formula": "original_energy_kwh / posthoc_pumped_m3",
+      "output_file": "baseline_records_84.csv"
+    },
+    {
+      "date": "2020-06-11",
+      "arm": "llm",
+      "original_run_id": "deefa28a47e6",
+      "schedule_sha": "06340ca536046597",
+      "energy_source_file": "sources/results_primary_merged.json",
+      "energy_source_pointer": "/rows/35/arms/llm/selected/energy_kwh",
+      "volume_source_file": "sources/q4_pumping_balance/replay_results.json",
+      "volume_source_pointer": "/rows/35/llm/pumped_m3",
+      "replay_metadata_pointer": "/meta",
+      "SEC_formula": "original_energy_kwh / posthoc_pumped_m3",
+      "output_file": "llm_selected_records_84.csv"
+    },
+    {
+      "date": "2020-06-12",
+      "arm": "baseline",
+      "original_run_id": "deefa28a47e6",
+      "schedule_sha": "486b85bcbb62db73",
+      "energy_source_file": "sources/results_primary_merged.json",
+      "energy_source_pointer": "/rows/36/baseline/energy_kwh",
+      "volume_source_file": "sources/q4_pumping_balance/replay_results.json",
+      "volume_source_pointer": "/rows/36/base/pumped_m3",
+      "replay_metadata_pointer": "/meta",
+      "SEC_formula": "original_energy_kwh / posthoc_pumped_m3",
+      "output_file": "baseline_records_84.csv"
+    },
+    {
+      "date": "2020-06-12",
+      "arm": "llm",
+      "original_run_id": "deefa28a47e6",
+      "schedule_sha": "cd6018baf460611b",
+      "energy_source_file": "sources/results_primary_merged.json",
+      "energy_source_pointer": "/rows/36/arms/llm/selected/energy_kwh",
+      "volume_source_file": "sources/q4_pumping_balance/replay_results.json",
+      "volume_source_pointer": "/rows/36/llm/pumped_m3",
+      "replay_metadata_pointer": "/meta",
+      "SEC_formula": "original_energy_kwh / posthoc_pumped_m3",
+      "output_file": "llm_selected_records_84.csv"
+    },
+    {
+      "date": "2020-06-13",
+      "arm": "baseline",
+      "original_run_id": "deefa28a47e6",
+      "schedule_sha": "c91e0c094d684dd1",
+      "energy_source_file": "sources/results_primary_merged.json",
+      "energy_source_pointer": "/rows/37/baseline/energy_kwh",
+      "volume_source_file": "sources/q4_pumping_balance/replay_results.json",
+      "volume_source_pointer": "/rows/37/base/pumped_m3",
+      "replay_metadata_pointer": "/meta",
+      "SEC_formula": "original_energy_kwh / posthoc_pumped_m3",
+      "output_file": "baseline_records_84.csv"
+    },
+    {
+      "date": "2020-06-13",
+      "arm": "llm",
+      "original_run_id": "deefa28a47e6",
+      "schedule_sha": "76d064926837eb70",
+      "energy_source_file": "sources/results_primary_merged.json",
+      "energy_source_pointer": "/rows/37/arms/llm/selected/energy_kwh",
+      "volume_source_file": "sources/q4_pumping_balance/replay_results.json",
+      "volume_source_pointer": "/rows/37/llm/pumped_m3",
+      "replay_metadata_pointer": "/meta",
+      "SEC_formula": "original_energy_kwh / posthoc_pumped_m3",
+      "output_file": "llm_selected_records_84.csv"
+    },
+    {
+      "date": "2020-06-14",
+      "arm": "baseline",
+      "original_run_id": "deefa28a47e6",
+      "schedule_sha": "6fb20ea86a2d6ffb",
+      "energy_source_file": "sources/results_primary_merged.json",
+      "energy_source_pointer": "/rows/38/baseline/energy_kwh",
+      "volume_source_file": "sources/q4_pumping_balance/replay_results.json",
+      "volume_source_pointer": "/rows/38/base/pumped_m3",
+      "replay_metadata_pointer": "/meta",
+      "SEC_formula": "original_energy_kwh / posthoc_pumped_m3",
+      "output_file": "baseline_records_84.csv"
+    },
+    {
+      "date": "2020-06-14",
+      "arm": "llm",
+      "original_run_id": "deefa28a47e6",
+      "schedule_sha": "42d308b70f8bacb7",
+      "energy_source_file": "sources/results_primary_merged.json",
+      "energy_source_pointer": "/rows/38/arms/llm/selected/energy_kwh",
+      "volume_source_file": "sources/q4_pumping_balance/replay_results.json",
+      "volume_source_pointer": "/rows/38/llm/pumped_m3",
+      "replay_metadata_pointer": "/meta",
+      "SEC_formula": "original_energy_kwh / posthoc_pumped_m3",
+      "output_file": "llm_selected_records_84.csv"
+    },
+    {
+      "date": "2020-06-15",
+      "arm": "baseline",
+      "original_run_id": "deefa28a47e6",
+      "schedule_sha": "d2407f966ee432f9",
+      "energy_source_file": "sources/results_primary_merged.json",
+      "energy_source_pointer": "/rows/39/baseline/energy_kwh",
+      "volume_source_file": "sources/q4_pumping_balance/replay_results.json",
+      "volume_source_pointer": "/rows/39/base/pumped_m3",
+      "replay_metadata_pointer": "/meta",
+      "SEC_formula": "original_energy_kwh / posthoc_pumped_m3",
+      "output_file": "baseline_records_84.csv"
+    },
+    {
+      "date": "2020-06-15",
+      "arm": "llm",
+      "original_run_id": "deefa28a47e6",
+      "schedule_sha": "213b6a5c51323638",
+      "energy_source_file": "sources/results_primary_merged.json",
+      "energy_source_pointer": "/rows/39/arms/llm/selected/energy_kwh",
+      "volume_source_file": "sources/q4_pumping_balance/replay_results.json",
+      "volume_source_pointer": "/rows/39/llm/pumped_m3",
+      "replay_metadata_pointer": "/meta",
+      "SEC_formula": "original_energy_kwh / posthoc_pumped_m3",
+      "output_file": "llm_selected_records_84.csv"
+    },
+    {
+      "date": "2020-06-16",
+      "arm": "baseline",
+      "original_run_id": "deefa28a47e6",
+      "schedule_sha": "308bf7fdfa7c4d40",
+      "energy_source_file": "sources/results_primary_merged.json",
+      "energy_source_pointer": "/rows/40/baseline/energy_kwh",
+      "volume_source_file": "sources/q4_pumping_balance/replay_results.json",
+      "volume_source_pointer": "/rows/40/base/pumped_m3",
+      "replay_metadata_pointer": "/meta",
+      "SEC_formula": "original_energy_kwh / posthoc_pumped_m3",
+      "output_file": "baseline_records_84.csv"
+    },
+    {
+      "date": "2020-06-16",
+      "arm": "llm",
+      "original_run_id": "deefa28a47e6",
+      "schedule_sha": "75e459da0c1ba940",
+      "energy_source_file": "sources/results_primary_merged.json",
+      "energy_source_pointer": "/rows/40/arms/llm/selected/energy_kwh",
+      "volume_source_file": "sources/q4_pumping_balance/replay_results.json",
+      "volume_source_pointer": "/rows/40/llm/pumped_m3",
+      "replay_metadata_pointer": "/meta",
+      "SEC_formula": "original_energy_kwh / posthoc_pumped_m3",
+      "output_file": "llm_selected_records_84.csv"
+    },
+    {
+      "date": "2020-06-17",
+      "arm": "baseline",
+      "original_run_id": "deefa28a47e6",
+      "schedule_sha": "d15b7f3a97d3f4c6",
+      "energy_source_file": "sources/results_primary_merged.json",
+      "energy_source_pointer": "/rows/41/baseline/energy_kwh",
+      "volume_source_file": "sources/q4_pumping_balance/replay_results.json",
+      "volume_source_pointer": "/rows/41/base/pumped_m3",
+      "replay_metadata_pointer": "/meta",
+      "SEC_formula": "original_energy_kwh / posthoc_pumped_m3",
+      "output_file": "baseline_records_84.csv"
+    },
+    {
+      "date": "2020-06-17",
+      "arm": "llm",
+      "original_run_id": "deefa28a47e6",
+      "schedule_sha": "a7dd3074ab62592c",
+      "energy_source_file": "sources/results_primary_merged.json",
+      "energy_source_pointer": "/rows/41/arms/llm/selected/energy_kwh",
+      "volume_source_file": "sources/q4_pumping_balance/replay_results.json",
+      "volume_source_pointer": "/rows/41/llm/pumped_m3",
+      "replay_metadata_pointer": "/meta",
+      "SEC_formula": "original_energy_kwh / posthoc_pumped_m3",
+      "output_file": "llm_selected_records_84.csv"
+    },
+    {
+      "date": "2020-07-12",
+      "arm": "baseline",
+      "original_run_id": "5eedea68472f",
+      "schedule_sha": "5363221c784d0682",
+      "energy_source_file": "sources/results_primary_merged.json",
+      "energy_source_pointer": "/rows/42/baseline/energy_kwh",
+      "volume_source_file": "sources/q4_pumping_balance/replay_results.json",
+      "volume_source_pointer": "/rows/42/base/pumped_m3",
+      "replay_metadata_pointer": "/meta",
+      "SEC_formula": "original_energy_kwh / posthoc_pumped_m3",
+      "output_file": "baseline_records_84.csv"
+    },
+    {
+      "date": "2020-07-12",
+      "arm": "llm",
+      "original_run_id": "5eedea68472f",
+      "schedule_sha": "78423f7a19644f6b",
+      "energy_source_file": "sources/results_primary_merged.json",
+      "energy_source_pointer": "/rows/42/arms/llm/selected/energy_kwh",
+      "volume_source_file": "sources/q4_pumping_balance/replay_results.json",
+      "volume_source_pointer": "/rows/42/llm/pumped_m3",
+      "replay_metadata_pointer": "/meta",
+      "SEC_formula": "original_energy_kwh / posthoc_pumped_m3",
+      "output_file": "llm_selected_records_84.csv"
+    },
+    {
+      "date": "2020-07-13",
+      "arm": "baseline",
+      "original_run_id": "5eedea68472f",
+      "schedule_sha": "b9d0fa45e9469089",
+      "energy_source_file": "sources/results_primary_merged.json",
+      "energy_source_pointer": "/rows/43/baseline/energy_kwh",
+      "volume_source_file": "sources/q4_pumping_balance/replay_results.json",
+      "volume_source_pointer": "/rows/43/base/pumped_m3",
+      "replay_metadata_pointer": "/meta",
+      "SEC_formula": "original_energy_kwh / posthoc_pumped_m3",
+      "output_file": "baseline_records_84.csv"
+    },
+    {
+      "date": "2020-07-13",
+      "arm": "llm",
+      "original_run_id": "5eedea68472f",
+      "schedule_sha": "1775735edd14d387",
+      "energy_source_file": "sources/results_primary_merged.json",
+      "energy_source_pointer": "/rows/43/arms/llm/selected/energy_kwh",
+      "volume_source_file": "sources/q4_pumping_balance/replay_results.json",
+      "volume_source_pointer": "/rows/43/llm/pumped_m3",
+      "replay_metadata_pointer": "/meta",
+      "SEC_formula": "original_energy_kwh / posthoc_pumped_m3",
+      "output_file": "llm_selected_records_84.csv"
+    },
+    {
+      "date": "2020-07-14",
+      "arm": "baseline",
+      "original_run_id": "5eedea68472f",
+      "schedule_sha": "ab5a478bf9ca9b0d",
+      "energy_source_file": "sources/results_primary_merged.json",
+      "energy_source_pointer": "/rows/44/baseline/energy_kwh",
+      "volume_source_file": "sources/q4_pumping_balance/replay_results.json",
+      "volume_source_pointer": "/rows/44/base/pumped_m3",
+      "replay_metadata_pointer": "/meta",
+      "SEC_formula": "original_energy_kwh / posthoc_pumped_m3",
+      "output_file": "baseline_records_84.csv"
+    },
+    {
+      "date": "2020-07-14",
+      "arm": "llm",
+      "original_run_id": "5eedea68472f",
+      "schedule_sha": "34f9cf279328e7a5",
+      "energy_source_file": "sources/results_primary_merged.json",
+      "energy_source_pointer": "/rows/44/arms/llm/selected/energy_kwh",
+      "volume_source_file": "sources/q4_pumping_balance/replay_results.json",
+      "volume_source_pointer": "/rows/44/llm/pumped_m3",
+      "replay_metadata_pointer": "/meta",
+      "SEC_formula": "original_energy_kwh / posthoc_pumped_m3",
+      "output_file": "llm_selected_records_84.csv"
+    },
+    {
+      "date": "2020-07-15",
+      "arm": "baseline",
+      "original_run_id": "5eedea68472f",
+      "schedule_sha": "30a14cde76f2e96d",
+      "energy_source_file": "sources/results_primary_merged.json",
+      "energy_source_pointer": "/rows/45/baseline/energy_kwh",
+      "volume_source_file": "sources/q4_pumping_balance/replay_results.json",
+      "volume_source_pointer": "/rows/45/base/pumped_m3",
+      "replay_metadata_pointer": "/meta",
+      "SEC_formula": "original_energy_kwh / posthoc_pumped_m3",
+      "output_file": "baseline_records_84.csv"
+    },
+    {
+      "date": "2020-07-15",
+      "arm": "llm",
+      "original_run_id": "5eedea68472f",
+      "schedule_sha": "e4edd92f58d94b64",
+      "energy_source_file": "sources/results_primary_merged.json",
+      "energy_source_pointer": "/rows/45/arms/llm/selected/energy_kwh",
+      "volume_source_file": "sources/q4_pumping_balance/replay_results.json",
+      "volume_source_pointer": "/rows/45/llm/pumped_m3",
+      "replay_metadata_pointer": "/meta",
+      "SEC_formula": "original_energy_kwh / posthoc_pumped_m3",
+      "output_file": "llm_selected_records_84.csv"
+    },
+    {
+      "date": "2020-07-16",
+      "arm": "baseline",
+      "original_run_id": "5eedea68472f",
+      "schedule_sha": "1d097dc963f121f9",
+      "energy_source_file": "sources/results_primary_merged.json",
+      "energy_source_pointer": "/rows/46/baseline/energy_kwh",
+      "volume_source_file": "sources/q4_pumping_balance/replay_results.json",
+      "volume_source_pointer": "/rows/46/base/pumped_m3",
+      "replay_metadata_pointer": "/meta",
+      "SEC_formula": "original_energy_kwh / posthoc_pumped_m3",
+      "output_file": "baseline_records_84.csv"
+    },
+    {
+      "date": "2020-07-16",
+      "arm": "llm",
+      "original_run_id": "5eedea68472f",
+      "schedule_sha": "6e91c702b47b79f4",
+      "energy_source_file": "sources/results_primary_merged.json",
+      "energy_source_pointer": "/rows/46/arms/llm/selected/energy_kwh",
+      "volume_source_file": "sources/q4_pumping_balance/replay_results.json",
+      "volume_source_pointer": "/rows/46/llm/pumped_m3",
+      "replay_metadata_pointer": "/meta",
+      "SEC_formula": "original_energy_kwh / posthoc_pumped_m3",
+      "output_file": "llm_selected_records_84.csv"
+    },
+    {
+      "date": "2020-07-17",
+      "arm": "baseline",
+      "original_run_id": "5eedea68472f",
+      "schedule_sha": "efc854c1ca073610",
+      "energy_source_file": "sources/results_primary_merged.json",
+      "energy_source_pointer": "/rows/47/baseline/energy_kwh",
+      "volume_source_file": "sources/q4_pumping_balance/replay_results.json",
+      "volume_source_pointer": "/rows/47/base/pumped_m3",
+      "replay_metadata_pointer": "/meta",
+      "SEC_formula": "original_energy_kwh / posthoc_pumped_m3",
+      "output_file": "baseline_records_84.csv"
+    },
+    {
+      "date": "2020-07-17",
+      "arm": "llm",
+      "original_run_id": "5eedea68472f",
+      "schedule_sha": "8233bb9c2a551ed4",
+      "energy_source_file": "sources/results_primary_merged.json",
+      "energy_source_pointer": "/rows/47/arms/llm/selected/energy_kwh",
+      "volume_source_file": "sources/q4_pumping_balance/replay_results.json",
+      "volume_source_pointer": "/rows/47/llm/pumped_m3",
+      "replay_metadata_pointer": "/meta",
+      "SEC_formula": "original_energy_kwh / posthoc_pumped_m3",
+      "output_file": "llm_selected_records_84.csv"
+    },
+    {
+      "date": "2020-07-18",
+      "arm": "baseline",
+      "original_run_id": "5eedea68472f",
+      "schedule_sha": "231a9ff4966644ce",
+      "energy_source_file": "sources/results_primary_merged.json",
+      "energy_source_pointer": "/rows/48/baseline/energy_kwh",
+      "volume_source_file": "sources/q4_pumping_balance/replay_results.json",
+      "volume_source_pointer": "/rows/48/base/pumped_m3",
+      "replay_metadata_pointer": "/meta",
+      "SEC_formula": "original_energy_kwh / posthoc_pumped_m3",
+      "output_file": "baseline_records_84.csv"
+    },
+    {
+      "date": "2020-07-18",
+      "arm": "llm",
+      "original_run_id": "5eedea68472f",
+      "schedule_sha": "6cdac7aa8fa24a16",
+      "energy_source_file": "sources/results_primary_merged.json",
+      "energy_source_pointer": "/rows/48/arms/llm/selected/energy_kwh",
+      "volume_source_file": "sources/q4_pumping_balance/replay_results.json",
+      "volume_source_pointer": "/rows/48/llm/pumped_m3",
+      "replay_metadata_pointer": "/meta",
+      "SEC_formula": "original_energy_kwh / posthoc_pumped_m3",
+      "output_file": "llm_selected_records_84.csv"
+    },
+    {
+      "date": "2020-08-12",
+      "arm": "baseline",
+      "original_run_id": "5eedea68472f",
+      "schedule_sha": "6bcf585e8d80b27d",
+      "energy_source_file": "sources/results_primary_merged.json",
+      "energy_source_pointer": "/rows/49/baseline/energy_kwh",
+      "volume_source_file": "sources/q4_pumping_balance/replay_results.json",
+      "volume_source_pointer": "/rows/49/base/pumped_m3",
+      "replay_metadata_pointer": "/meta",
+      "SEC_formula": "original_energy_kwh / posthoc_pumped_m3",
+      "output_file": "baseline_records_84.csv"
+    },
+    {
+      "date": "2020-08-12",
+      "arm": "llm",
+      "original_run_id": "5eedea68472f",
+      "schedule_sha": "98617631903f2f0c",
+      "energy_source_file": "sources/results_primary_merged.json",
+      "energy_source_pointer": "/rows/49/arms/llm/selected/energy_kwh",
+      "volume_source_file": "sources/q4_pumping_balance/replay_results.json",
+      "volume_source_pointer": "/rows/49/llm/pumped_m3",
+      "replay_metadata_pointer": "/meta",
+      "SEC_formula": "original_energy_kwh / posthoc_pumped_m3",
+      "output_file": "llm_selected_records_84.csv"
+    },
+    {
+      "date": "2020-08-13",
+      "arm": "baseline",
+      "original_run_id": "5eedea68472f",
+      "schedule_sha": "17b950997a98e6dc",
+      "energy_source_file": "sources/results_primary_merged.json",
+      "energy_source_pointer": "/rows/50/baseline/energy_kwh",
+      "volume_source_file": "sources/q4_pumping_balance/replay_results.json",
+      "volume_source_pointer": "/rows/50/base/pumped_m3",
+      "replay_metadata_pointer": "/meta",
+      "SEC_formula": "original_energy_kwh / posthoc_pumped_m3",
+      "output_file": "baseline_records_84.csv"
+    },
+    {
+      "date": "2020-08-13",
+      "arm": "llm",
+      "original_run_id": "5eedea68472f",
+      "schedule_sha": "35bba20439e75475",
+      "energy_source_file": "sources/results_primary_merged.json",
+      "energy_source_pointer": "/rows/50/arms/llm/selected/energy_kwh",
+      "volume_source_file": "sources/q4_pumping_balance/replay_results.json",
+      "volume_source_pointer": "/rows/50/llm/pumped_m3",
+      "replay_metadata_pointer": "/meta",
+      "SEC_formula": "original_energy_kwh / posthoc_pumped_m3",
+      "output_file": "llm_selected_records_84.csv"
+    },
+    {
+      "date": "2020-08-14",
+      "arm": "baseline",
+      "original_run_id": "5eedea68472f",
+      "schedule_sha": "5071d5c0a817468c",
+      "energy_source_file": "sources/results_primary_merged.json",
+      "energy_source_pointer": "/rows/51/baseline/energy_kwh",
+      "volume_source_file": "sources/q4_pumping_balance/replay_results.json",
+      "volume_source_pointer": "/rows/51/base/pumped_m3",
+      "replay_metadata_pointer": "/meta",
+      "SEC_formula": "original_energy_kwh / posthoc_pumped_m3",
+      "output_file": "baseline_records_84.csv"
+    },
+    {
+      "date": "2020-08-14",
+      "arm": "llm",
+      "original_run_id": "5eedea68472f",
+      "schedule_sha": "74a8a5a58462b4e8",
+      "energy_source_file": "sources/results_primary_merged.json",
+      "energy_source_pointer": "/rows/51/arms/llm/selected/energy_kwh",
+      "volume_source_file": "sources/q4_pumping_balance/replay_results.json",
+      "volume_source_pointer": "/rows/51/llm/pumped_m3",
+      "replay_metadata_pointer": "/meta",
+      "SEC_formula": "original_energy_kwh / posthoc_pumped_m3",
+      "output_file": "llm_selected_records_84.csv"
+    },
+    {
+      "date": "2020-08-15",
+      "arm": "baseline",
+      "original_run_id": "5eedea68472f",
+      "schedule_sha": "4e9b0b61fe5d3d33",
+      "energy_source_file": "sources/results_primary_merged.json",
+      "energy_source_pointer": "/rows/52/baseline/energy_kwh",
+      "volume_source_file": "sources/q4_pumping_balance/replay_results.json",
+      "volume_source_pointer": "/rows/52/base/pumped_m3",
+      "replay_metadata_pointer": "/meta",
+      "SEC_formula": "original_energy_kwh / posthoc_pumped_m3",
+      "output_file": "baseline_records_84.csv"
+    },
+    {
+      "date": "2020-08-15",
+      "arm": "llm",
+      "original_run_id": "5eedea68472f",
+      "schedule_sha": "cba003cae16a5473",
+      "energy_source_file": "sources/results_primary_merged.json",
+      "energy_source_pointer": "/rows/52/arms/llm/selected/energy_kwh",
+      "volume_source_file": "sources/q4_pumping_balance/replay_results.json",
+      "volume_source_pointer": "/rows/52/llm/pumped_m3",
+      "replay_metadata_pointer": "/meta",
+      "SEC_formula": "original_energy_kwh / posthoc_pumped_m3",
+      "output_file": "llm_selected_records_84.csv"
+    },
+    {
+      "date": "2020-08-16",
+      "arm": "baseline",
+      "original_run_id": "5eedea68472f",
+      "schedule_sha": "ce09d0965aacbf76",
+      "energy_source_file": "sources/results_primary_merged.json",
+      "energy_source_pointer": "/rows/53/baseline/energy_kwh",
+      "volume_source_file": "sources/q4_pumping_balance/replay_results.json",
+      "volume_source_pointer": "/rows/53/base/pumped_m3",
+      "replay_metadata_pointer": "/meta",
+      "SEC_formula": "original_energy_kwh / posthoc_pumped_m3",
+      "output_file": "baseline_records_84.csv"
+    },
+    {
+      "date": "2020-08-16",
+      "arm": "llm",
+      "original_run_id": "5eedea68472f",
+      "schedule_sha": "72ee222ffdcfddbb",
+      "energy_source_file": "sources/results_primary_merged.json",
+      "energy_source_pointer": "/rows/53/arms/llm/selected/energy_kwh",
+      "volume_source_file": "sources/q4_pumping_balance/replay_results.json",
+      "volume_source_pointer": "/rows/53/llm/pumped_m3",
+      "replay_metadata_pointer": "/meta",
+      "SEC_formula": "original_energy_kwh / posthoc_pumped_m3",
+      "output_file": "llm_selected_records_84.csv"
+    },
+    {
+      "date": "2020-08-17",
+      "arm": "baseline",
+      "original_run_id": "5eedea68472f",
+      "schedule_sha": "b3dcae262461c7df",
+      "energy_source_file": "sources/results_primary_merged.json",
+      "energy_source_pointer": "/rows/54/baseline/energy_kwh",
+      "volume_source_file": "sources/q4_pumping_balance/replay_results.json",
+      "volume_source_pointer": "/rows/54/base/pumped_m3",
+      "replay_metadata_pointer": "/meta",
+      "SEC_formula": "original_energy_kwh / posthoc_pumped_m3",
+      "output_file": "baseline_records_84.csv"
+    },
+    {
+      "date": "2020-08-17",
+      "arm": "llm",
+      "original_run_id": "5eedea68472f",
+      "schedule_sha": "1e58eb94ab9d52ab",
+      "energy_source_file": "sources/results_primary_merged.json",
+      "energy_source_pointer": "/rows/54/arms/llm/selected/energy_kwh",
+      "volume_source_file": "sources/q4_pumping_balance/replay_results.json",
+      "volume_source_pointer": "/rows/54/llm/pumped_m3",
+      "replay_metadata_pointer": "/meta",
+      "SEC_formula": "original_energy_kwh / posthoc_pumped_m3",
+      "output_file": "llm_selected_records_84.csv"
+    },
+    {
+      "date": "2020-08-18",
+      "arm": "baseline",
+      "original_run_id": "5eedea68472f",
+      "schedule_sha": "2d98a0e777c46899",
+      "energy_source_file": "sources/results_primary_merged.json",
+      "energy_source_pointer": "/rows/55/baseline/energy_kwh",
+      "volume_source_file": "sources/q4_pumping_balance/replay_results.json",
+      "volume_source_pointer": "/rows/55/base/pumped_m3",
+      "replay_metadata_pointer": "/meta",
+      "SEC_formula": "original_energy_kwh / posthoc_pumped_m3",
+      "output_file": "baseline_records_84.csv"
+    },
+    {
+      "date": "2020-08-18",
+      "arm": "llm",
+      "original_run_id": "5eedea68472f",
+      "schedule_sha": "3f21df336dd1f1ff",
+      "energy_source_file": "sources/results_primary_merged.json",
+      "energy_source_pointer": "/rows/55/arms/llm/selected/energy_kwh",
+      "volume_source_file": "sources/q4_pumping_balance/replay_results.json",
+      "volume_source_pointer": "/rows/55/llm/pumped_m3",
+      "replay_metadata_pointer": "/meta",
+      "SEC_formula": "original_energy_kwh / posthoc_pumped_m3",
+      "output_file": "llm_selected_records_84.csv"
+    },
+    {
+      "date": "2020-09-12",
+      "arm": "baseline",
+      "original_run_id": "5eedea68472f",
+      "schedule_sha": "89c3ecfa6c233a22",
+      "energy_source_file": "sources/results_primary_merged.json",
+      "energy_source_pointer": "/rows/56/baseline/energy_kwh",
+      "volume_source_file": "sources/q4_pumping_balance/replay_results.json",
+      "volume_source_pointer": "/rows/56/base/pumped_m3",
+      "replay_metadata_pointer": "/meta",
+      "SEC_formula": "original_energy_kwh / posthoc_pumped_m3",
+      "output_file": "baseline_records_84.csv"
+    },
+    {
+      "date": "2020-09-12",
+      "arm": "llm",
+      "original_run_id": "5eedea68472f",
+      "schedule_sha": "c82c96f947076a78",
+      "energy_source_file": "sources/results_primary_merged.json",
+      "energy_source_pointer": "/rows/56/arms/llm/selected/energy_kwh",
+      "volume_source_file": "sources/q4_pumping_balance/replay_results.json",
+      "volume_source_pointer": "/rows/56/llm/pumped_m3",
+      "replay_metadata_pointer": "/meta",
+      "SEC_formula": "original_energy_kwh / posthoc_pumped_m3",
+      "output_file": "llm_selected_records_84.csv"
+    },
+    {
+      "date": "2020-09-13",
+      "arm": "baseline",
+      "original_run_id": "5eedea68472f",
+      "schedule_sha": "8c504f047ce960ea",
+      "energy_source_file": "sources/results_primary_merged.json",
+      "energy_source_pointer": "/rows/57/baseline/energy_kwh",
+      "volume_source_file": "sources/q4_pumping_balance/replay_results.json",
+      "volume_source_pointer": "/rows/57/base/pumped_m3",
+      "replay_metadata_pointer": "/meta",
+      "SEC_formula": "original_energy_kwh / posthoc_pumped_m3",
+      "output_file": "baseline_records_84.csv"
+    },
+    {
+      "date": "2020-09-13",
+      "arm": "llm",
+      "original_run_id": "5eedea68472f",
+      "schedule_sha": "2c58d5464db12373",
+      "energy_source_file": "sources/results_primary_merged.json",
+      "energy_source_pointer": "/rows/57/arms/llm/selected/energy_kwh",
+      "volume_source_file": "sources/q4_pumping_balance/replay_results.json",
+      "volume_source_pointer": "/rows/57/llm/pumped_m3",
+      "replay_metadata_pointer": "/meta",
+      "SEC_formula": "original_energy_kwh / posthoc_pumped_m3",
+      "output_file": "llm_selected_records_84.csv"
+    },
+    {
+      "date": "2020-09-14",
+      "arm": "baseline",
+      "original_run_id": "5eedea68472f",
+      "schedule_sha": "18975e20ed78556b",
+      "energy_source_file": "sources/results_primary_merged.json",
+      "energy_source_pointer": "/rows/58/baseline/energy_kwh",
+      "volume_source_file": "sources/q4_pumping_balance/replay_results.json",
+      "volume_source_pointer": "/rows/58/base/pumped_m3",
+      "replay_metadata_pointer": "/meta",
+      "SEC_formula": "original_energy_kwh / posthoc_pumped_m3",
+      "output_file": "baseline_records_84.csv"
+    },
+    {
+      "date": "2020-09-14",
+      "arm": "llm",
+      "original_run_id": "5eedea68472f",
+      "schedule_sha": "472c995ccd549cb3",
+      "energy_source_file": "sources/results_primary_merged.json",
+      "energy_source_pointer": "/rows/58/arms/llm/selected/energy_kwh",
+      "volume_source_file": "sources/q4_pumping_balance/replay_results.json",
+      "volume_source_pointer": "/rows/58/llm/pumped_m3",
+      "replay_metadata_pointer": "/meta",
+      "SEC_formula": "original_energy_kwh / posthoc_pumped_m3",
+      "output_file": "llm_selected_records_84.csv"
+    },
+    {
+      "date": "2020-09-15",
+      "arm": "baseline",
+      "original_run_id": "5eedea68472f",
+      "schedule_sha": "6f01f1330bb64650",
+      "energy_source_file": "sources/results_primary_merged.json",
+      "energy_source_pointer": "/rows/59/baseline/energy_kwh",
+      "volume_source_file": "sources/q4_pumping_balance/replay_results.json",
+      "volume_source_pointer": "/rows/59/base/pumped_m3",
+      "replay_metadata_pointer": "/meta",
+      "SEC_formula": "original_energy_kwh / posthoc_pumped_m3",
+      "output_file": "baseline_records_84.csv"
+    },
+    {
+      "date": "2020-09-15",
+      "arm": "llm",
+      "original_run_id": "5eedea68472f",
+      "schedule_sha": "e47a6f7f2968b679",
+      "energy_source_file": "sources/results_primary_merged.json",
+      "energy_source_pointer": "/rows/59/arms/llm/selected/energy_kwh",
+      "volume_source_file": "sources/q4_pumping_balance/replay_results.json",
+      "volume_source_pointer": "/rows/59/llm/pumped_m3",
+      "replay_metadata_pointer": "/meta",
+      "SEC_formula": "original_energy_kwh / posthoc_pumped_m3",
+      "output_file": "llm_selected_records_84.csv"
+    },
+    {
+      "date": "2020-09-16",
+      "arm": "baseline",
+      "original_run_id": "5eedea68472f",
+      "schedule_sha": "66c76c2bf4ad7ebf",
+      "energy_source_file": "sources/results_primary_merged.json",
+      "energy_source_pointer": "/rows/60/baseline/energy_kwh",
+      "volume_source_file": "sources/q4_pumping_balance/replay_results.json",
+      "volume_source_pointer": "/rows/60/base/pumped_m3",
+      "replay_metadata_pointer": "/meta",
+      "SEC_formula": "original_energy_kwh / posthoc_pumped_m3",
+      "output_file": "baseline_records_84.csv"
+    },
+    {
+      "date": "2020-09-16",
+      "arm": "llm",
+      "original_run_id": "5eedea68472f",
+      "schedule_sha": "da414e088c93e387",
+      "energy_source_file": "sources/results_primary_merged.json",
+      "energy_source_pointer": "/rows/60/arms/llm/selected/energy_kwh",
+      "volume_source_file": "sources/q4_pumping_balance/replay_results.json",
+      "volume_source_pointer": "/rows/60/llm/pumped_m3",
+      "replay_metadata_pointer": "/meta",
+      "SEC_formula": "original_energy_kwh / posthoc_pumped_m3",
+      "output_file": "llm_selected_records_84.csv"
+    },
+    {
+      "date": "2020-09-17",
+      "arm": "baseline",
+      "original_run_id": "5eedea68472f",
+      "schedule_sha": "ab5a478bf9ca9b0d",
+      "energy_source_file": "sources/results_primary_merged.json",
+      "energy_source_pointer": "/rows/61/baseline/energy_kwh",
+      "volume_source_file": "sources/q4_pumping_balance/replay_results.json",
+      "volume_source_pointer": "/rows/61/base/pumped_m3",
+      "replay_metadata_pointer": "/meta",
+      "SEC_formula": "original_energy_kwh / posthoc_pumped_m3",
+      "output_file": "baseline_records_84.csv"
+    },
+    {
+      "date": "2020-09-17",
+      "arm": "llm",
+      "original_run_id": "5eedea68472f",
+      "schedule_sha": "8227538a46359e57",
+      "energy_source_file": "sources/results_primary_merged.json",
+      "energy_source_pointer": "/rows/61/arms/llm/selected/energy_kwh",
+      "volume_source_file": "sources/q4_pumping_balance/replay_results.json",
+      "volume_source_pointer": "/rows/61/llm/pumped_m3",
+      "replay_metadata_pointer": "/meta",
+      "SEC_formula": "original_energy_kwh / posthoc_pumped_m3",
+      "output_file": "llm_selected_records_84.csv"
+    },
+    {
+      "date": "2020-09-18",
+      "arm": "baseline",
+      "original_run_id": "5eedea68472f",
+      "schedule_sha": "736d6be033b53f62",
+      "energy_source_file": "sources/results_primary_merged.json",
+      "energy_source_pointer": "/rows/62/baseline/energy_kwh",
+      "volume_source_file": "sources/q4_pumping_balance/replay_results.json",
+      "volume_source_pointer": "/rows/62/base/pumped_m3",
+      "replay_metadata_pointer": "/meta",
+      "SEC_formula": "original_energy_kwh / posthoc_pumped_m3",
+      "output_file": "baseline_records_84.csv"
+    },
+    {
+      "date": "2020-09-18",
+      "arm": "llm",
+      "original_run_id": "5eedea68472f",
+      "schedule_sha": "f3106fcfad88ca0b",
+      "energy_source_file": "sources/results_primary_merged.json",
+      "energy_source_pointer": "/rows/62/arms/llm/selected/energy_kwh",
+      "volume_source_file": "sources/q4_pumping_balance/replay_results.json",
+      "volume_source_pointer": "/rows/62/llm/pumped_m3",
+      "replay_metadata_pointer": "/meta",
+      "SEC_formula": "original_energy_kwh / posthoc_pumped_m3",
+      "output_file": "llm_selected_records_84.csv"
+    },
+    {
+      "date": "2020-10-12",
+      "arm": "baseline",
+      "original_run_id": "5eedea68472f",
+      "schedule_sha": "123a94b7f3621fb8",
+      "energy_source_file": "sources/results_primary_merged.json",
+      "energy_source_pointer": "/rows/63/baseline/energy_kwh",
+      "volume_source_file": "sources/q4_pumping_balance/replay_results.json",
+      "volume_source_pointer": "/rows/63/base/pumped_m3",
+      "replay_metadata_pointer": "/meta",
+      "SEC_formula": "original_energy_kwh / posthoc_pumped_m3",
+      "output_file": "baseline_records_84.csv"
+    },
+    {
+      "date": "2020-10-12",
+      "arm": "llm",
+      "original_run_id": "5eedea68472f",
+      "schedule_sha": "f785dcf89e8bcd1f",
+      "energy_source_file": "sources/results_primary_merged.json",
+      "energy_source_pointer": "/rows/63/arms/llm/selected/energy_kwh",
+      "volume_source_file": "sources/q4_pumping_balance/replay_results.json",
+      "volume_source_pointer": "/rows/63/llm/pumped_m3",
+      "replay_metadata_pointer": "/meta",
+      "SEC_formula": "original_energy_kwh / posthoc_pumped_m3",
+      "output_file": "llm_selected_records_84.csv"
+    },
+    {
+      "date": "2020-10-13",
+      "arm": "baseline",
+      "original_run_id": "1082948b63b3",
+      "schedule_sha": "678cc14fcb09adc7",
+      "energy_source_file": "sources/results_primary_merged.json",
+      "energy_source_pointer": "/rows/64/baseline/energy_kwh",
+      "volume_source_file": "sources/q4_pumping_balance/replay_results.json",
+      "volume_source_pointer": "/rows/64/base/pumped_m3",
+      "replay_metadata_pointer": "/meta",
+      "SEC_formula": "original_energy_kwh / posthoc_pumped_m3",
+      "output_file": "baseline_records_84.csv"
+    },
+    {
+      "date": "2020-10-13",
+      "arm": "llm",
+      "original_run_id": "1082948b63b3",
+      "schedule_sha": "04a32e0795a26fce",
+      "energy_source_file": "sources/results_primary_merged.json",
+      "energy_source_pointer": "/rows/64/arms/llm/selected/energy_kwh",
+      "volume_source_file": "sources/q4_pumping_balance/replay_results.json",
+      "volume_source_pointer": "/rows/64/llm/pumped_m3",
+      "replay_metadata_pointer": "/meta",
+      "SEC_formula": "original_energy_kwh / posthoc_pumped_m3",
+      "output_file": "llm_selected_records_84.csv"
+    },
+    {
+      "date": "2020-10-14",
+      "arm": "baseline",
+      "original_run_id": "1082948b63b3",
+      "schedule_sha": "43e899722178127a",
+      "energy_source_file": "sources/results_primary_merged.json",
+      "energy_source_pointer": "/rows/65/baseline/energy_kwh",
+      "volume_source_file": "sources/q4_pumping_balance/replay_results.json",
+      "volume_source_pointer": "/rows/65/base/pumped_m3",
+      "replay_metadata_pointer": "/meta",
+      "SEC_formula": "original_energy_kwh / posthoc_pumped_m3",
+      "output_file": "baseline_records_84.csv"
+    },
+    {
+      "date": "2020-10-14",
+      "arm": "llm",
+      "original_run_id": "1082948b63b3",
+      "schedule_sha": "9434ab74077069bb",
+      "energy_source_file": "sources/results_primary_merged.json",
+      "energy_source_pointer": "/rows/65/arms/llm/selected/energy_kwh",
+      "volume_source_file": "sources/q4_pumping_balance/replay_results.json",
+      "volume_source_pointer": "/rows/65/llm/pumped_m3",
+      "replay_metadata_pointer": "/meta",
+      "SEC_formula": "original_energy_kwh / posthoc_pumped_m3",
+      "output_file": "llm_selected_records_84.csv"
+    },
+    {
+      "date": "2020-10-15",
+      "arm": "baseline",
+      "original_run_id": "1082948b63b3",
+      "schedule_sha": "8f3290806d3b6152",
+      "energy_source_file": "sources/results_primary_merged.json",
+      "energy_source_pointer": "/rows/66/baseline/energy_kwh",
+      "volume_source_file": "sources/q4_pumping_balance/replay_results.json",
+      "volume_source_pointer": "/rows/66/base/pumped_m3",
+      "replay_metadata_pointer": "/meta",
+      "SEC_formula": "original_energy_kwh / posthoc_pumped_m3",
+      "output_file": "baseline_records_84.csv"
+    },
+    {
+      "date": "2020-10-15",
+      "arm": "llm",
+      "original_run_id": "1082948b63b3",
+      "schedule_sha": "f2202e52df91c0cd",
+      "energy_source_file": "sources/results_primary_merged.json",
+      "energy_source_pointer": "/rows/66/arms/llm/selected/energy_kwh",
+      "volume_source_file": "sources/q4_pumping_balance/replay_results.json",
+      "volume_source_pointer": "/rows/66/llm/pumped_m3",
+      "replay_metadata_pointer": "/meta",
+      "SEC_formula": "original_energy_kwh / posthoc_pumped_m3",
+      "output_file": "llm_selected_records_84.csv"
+    },
+    {
+      "date": "2020-10-16",
+      "arm": "baseline",
+      "original_run_id": "1082948b63b3",
+      "schedule_sha": "8c3dfd698dfb65db",
+      "energy_source_file": "sources/results_primary_merged.json",
+      "energy_source_pointer": "/rows/67/baseline/energy_kwh",
+      "volume_source_file": "sources/q4_pumping_balance/replay_results.json",
+      "volume_source_pointer": "/rows/67/base/pumped_m3",
+      "replay_metadata_pointer": "/meta",
+      "SEC_formula": "original_energy_kwh / posthoc_pumped_m3",
+      "output_file": "baseline_records_84.csv"
+    },
+    {
+      "date": "2020-10-16",
+      "arm": "llm",
+      "original_run_id": "1082948b63b3",
+      "schedule_sha": "3012d4514df013d0",
+      "energy_source_file": "sources/results_primary_merged.json",
+      "energy_source_pointer": "/rows/67/arms/llm/selected/energy_kwh",
+      "volume_source_file": "sources/q4_pumping_balance/replay_results.json",
+      "volume_source_pointer": "/rows/67/llm/pumped_m3",
+      "replay_metadata_pointer": "/meta",
+      "SEC_formula": "original_energy_kwh / posthoc_pumped_m3",
+      "output_file": "llm_selected_records_84.csv"
+    },
+    {
+      "date": "2020-10-17",
+      "arm": "baseline",
+      "original_run_id": "1082948b63b3",
+      "schedule_sha": "7878109d63f08074",
+      "energy_source_file": "sources/results_primary_merged.json",
+      "energy_source_pointer": "/rows/68/baseline/energy_kwh",
+      "volume_source_file": "sources/q4_pumping_balance/replay_results.json",
+      "volume_source_pointer": "/rows/68/base/pumped_m3",
+      "replay_metadata_pointer": "/meta",
+      "SEC_formula": "original_energy_kwh / posthoc_pumped_m3",
+      "output_file": "baseline_records_84.csv"
+    },
+    {
+      "date": "2020-10-17",
+      "arm": "llm",
+      "original_run_id": "1082948b63b3",
+      "schedule_sha": "0514d8a57a850933",
+      "energy_source_file": "sources/results_primary_merged.json",
+      "energy_source_pointer": "/rows/68/arms/llm/selected/energy_kwh",
+      "volume_source_file": "sources/q4_pumping_balance/replay_results.json",
+      "volume_source_pointer": "/rows/68/llm/pumped_m3",
+      "replay_metadata_pointer": "/meta",
+      "SEC_formula": "original_energy_kwh / posthoc_pumped_m3",
+      "output_file": "llm_selected_records_84.csv"
+    },
+    {
+      "date": "2020-10-18",
+      "arm": "baseline",
+      "original_run_id": "1082948b63b3",
+      "schedule_sha": "3ccd67ac8bbf7b29",
+      "energy_source_file": "sources/results_primary_merged.json",
+      "energy_source_pointer": "/rows/69/baseline/energy_kwh",
+      "volume_source_file": "sources/q4_pumping_balance/replay_results.json",
+      "volume_source_pointer": "/rows/69/base/pumped_m3",
+      "replay_metadata_pointer": "/meta",
+      "SEC_formula": "original_energy_kwh / posthoc_pumped_m3",
+      "output_file": "baseline_records_84.csv"
+    },
+    {
+      "date": "2020-10-18",
+      "arm": "llm",
+      "original_run_id": "1082948b63b3",
+      "schedule_sha": "5ed437e2010f2a63",
+      "energy_source_file": "sources/results_primary_merged.json",
+      "energy_source_pointer": "/rows/69/arms/llm/selected/energy_kwh",
+      "volume_source_file": "sources/q4_pumping_balance/replay_results.json",
+      "volume_source_pointer": "/rows/69/llm/pumped_m3",
+      "replay_metadata_pointer": "/meta",
+      "SEC_formula": "original_energy_kwh / posthoc_pumped_m3",
+      "output_file": "llm_selected_records_84.csv"
+    },
+    {
+      "date": "2020-11-12",
+      "arm": "baseline",
+      "original_run_id": "1082948b63b3",
+      "schedule_sha": "1d6d4fe077bf59ff",
+      "energy_source_file": "sources/results_primary_merged.json",
+      "energy_source_pointer": "/rows/70/baseline/energy_kwh",
+      "volume_source_file": "sources/q4_pumping_balance/replay_results.json",
+      "volume_source_pointer": "/rows/70/base/pumped_m3",
+      "replay_metadata_pointer": "/meta",
+      "SEC_formula": "original_energy_kwh / posthoc_pumped_m3",
+      "output_file": "baseline_records_84.csv"
+    },
+    {
+      "date": "2020-11-12",
+      "arm": "llm",
+      "original_run_id": "1082948b63b3",
+      "schedule_sha": "171a666fafb083b9",
+      "energy_source_file": "sources/results_primary_merged.json",
+      "energy_source_pointer": "/rows/70/arms/llm/selected/energy_kwh",
+      "volume_source_file": "sources/q4_pumping_balance/replay_results.json",
+      "volume_source_pointer": "/rows/70/llm/pumped_m3",
+      "replay_metadata_pointer": "/meta",
+      "SEC_formula": "original_energy_kwh / posthoc_pumped_m3",
+      "output_file": "llm_selected_records_84.csv"
+    },
+    {
+      "date": "2020-11-13",
+      "arm": "baseline",
+      "original_run_id": "1082948b63b3",
+      "schedule_sha": "0413c5bbbc9b46b0",
+      "energy_source_file": "sources/results_primary_merged.json",
+      "energy_source_pointer": "/rows/71/baseline/energy_kwh",
+      "volume_source_file": "sources/q4_pumping_balance/replay_results.json",
+      "volume_source_pointer": "/rows/71/base/pumped_m3",
+      "replay_metadata_pointer": "/meta",
+      "SEC_formula": "original_energy_kwh / posthoc_pumped_m3",
+      "output_file": "baseline_records_84.csv"
+    },
+    {
+      "date": "2020-11-13",
+      "arm": "llm",
+      "original_run_id": "1082948b63b3",
+      "schedule_sha": "dc4d00420bf2dd0e",
+      "energy_source_file": "sources/results_primary_merged.json",
+      "energy_source_pointer": "/rows/71/arms/llm/selected/energy_kwh",
+      "volume_source_file": "sources/q4_pumping_balance/replay_results.json",
+      "volume_source_pointer": "/rows/71/llm/pumped_m3",
+      "replay_metadata_pointer": "/meta",
+      "SEC_formula": "original_energy_kwh / posthoc_pumped_m3",
+      "output_file": "llm_selected_records_84.csv"
+    },
+    {
+      "date": "2020-11-14",
+      "arm": "baseline",
+      "original_run_id": "1082948b63b3",
+      "schedule_sha": "046debc9dacb9fd3",
+      "energy_source_file": "sources/results_primary_merged.json",
+      "energy_source_pointer": "/rows/72/baseline/energy_kwh",
+      "volume_source_file": "sources/q4_pumping_balance/replay_results.json",
+      "volume_source_pointer": "/rows/72/base/pumped_m3",
+      "replay_metadata_pointer": "/meta",
+      "SEC_formula": "original_energy_kwh / posthoc_pumped_m3",
+      "output_file": "baseline_records_84.csv"
+    },
+    {
+      "date": "2020-11-14",
+      "arm": "llm",
+      "original_run_id": "1082948b63b3",
+      "schedule_sha": "03fe1bb09a65e843",
+      "energy_source_file": "sources/results_primary_merged.json",
+      "energy_source_pointer": "/rows/72/arms/llm/selected/energy_kwh",
+      "volume_source_file": "sources/q4_pumping_balance/replay_results.json",
+      "volume_source_pointer": "/rows/72/llm/pumped_m3",
+      "replay_metadata_pointer": "/meta",
+      "SEC_formula": "original_energy_kwh / posthoc_pumped_m3",
+      "output_file": "llm_selected_records_84.csv"
+    },
+    {
+      "date": "2020-11-15",
+      "arm": "baseline",
+      "original_run_id": "1082948b63b3",
+      "schedule_sha": "c5e929a63aa44312",
+      "energy_source_file": "sources/results_primary_merged.json",
+      "energy_source_pointer": "/rows/73/baseline/energy_kwh",
+      "volume_source_file": "sources/q4_pumping_balance/replay_results.json",
+      "volume_source_pointer": "/rows/73/base/pumped_m3",
+      "replay_metadata_pointer": "/meta",
+      "SEC_formula": "original_energy_kwh / posthoc_pumped_m3",
+      "output_file": "baseline_records_84.csv"
+    },
+    {
+      "date": "2020-11-15",
+      "arm": "llm",
+      "original_run_id": "1082948b63b3",
+      "schedule_sha": "62c49ddcaa724bd5",
+      "energy_source_file": "sources/results_primary_merged.json",
+      "energy_source_pointer": "/rows/73/arms/llm/selected/energy_kwh",
+      "volume_source_file": "sources/q4_pumping_balance/replay_results.json",
+      "volume_source_pointer": "/rows/73/llm/pumped_m3",
+      "replay_metadata_pointer": "/meta",
+      "SEC_formula": "original_energy_kwh / posthoc_pumped_m3",
+      "output_file": "llm_selected_records_84.csv"
+    },
+    {
+      "date": "2020-11-16",
+      "arm": "baseline",
+      "original_run_id": "1082948b63b3",
+      "schedule_sha": "590f7122f178e2cf",
+      "energy_source_file": "sources/results_primary_merged.json",
+      "energy_source_pointer": "/rows/74/baseline/energy_kwh",
+      "volume_source_file": "sources/q4_pumping_balance/replay_results.json",
+      "volume_source_pointer": "/rows/74/base/pumped_m3",
+      "replay_metadata_pointer": "/meta",
+      "SEC_formula": "original_energy_kwh / posthoc_pumped_m3",
+      "output_file": "baseline_records_84.csv"
+    },
+    {
+      "date": "2020-11-16",
+      "arm": "llm",
+      "original_run_id": "1082948b63b3",
+      "schedule_sha": "a8f56255036acb3f",
+      "energy_source_file": "sources/results_primary_merged.json",
+      "energy_source_pointer": "/rows/74/arms/llm/selected/energy_kwh",
+      "volume_source_file": "sources/q4_pumping_balance/replay_results.json",
+      "volume_source_pointer": "/rows/74/llm/pumped_m3",
+      "replay_metadata_pointer": "/meta",
+      "SEC_formula": "original_energy_kwh / posthoc_pumped_m3",
+      "output_file": "llm_selected_records_84.csv"
+    },
+    {
+      "date": "2020-11-17",
+      "arm": "baseline",
+      "original_run_id": "1082948b63b3",
+      "schedule_sha": "9b2ab6873cfadcaa",
+      "energy_source_file": "sources/results_primary_merged.json",
+      "energy_source_pointer": "/rows/75/baseline/energy_kwh",
+      "volume_source_file": "sources/q4_pumping_balance/replay_results.json",
+      "volume_source_pointer": "/rows/75/base/pumped_m3",
+      "replay_metadata_pointer": "/meta",
+      "SEC_formula": "original_energy_kwh / posthoc_pumped_m3",
+      "output_file": "baseline_records_84.csv"
+    },
+    {
+      "date": "2020-11-17",
+      "arm": "llm",
+      "original_run_id": "1082948b63b3",
+      "schedule_sha": "a8d6066358922bac",
+      "energy_source_file": "sources/results_primary_merged.json",
+      "energy_source_pointer": "/rows/75/arms/llm/selected/energy_kwh",
+      "volume_source_file": "sources/q4_pumping_balance/replay_results.json",
+      "volume_source_pointer": "/rows/75/llm/pumped_m3",
+      "replay_metadata_pointer": "/meta",
+      "SEC_formula": "original_energy_kwh / posthoc_pumped_m3",
+      "output_file": "llm_selected_records_84.csv"
+    },
+    {
+      "date": "2020-11-18",
+      "arm": "baseline",
+      "original_run_id": "1082948b63b3",
+      "schedule_sha": "8e9e15c4e6958785",
+      "energy_source_file": "sources/results_primary_merged.json",
+      "energy_source_pointer": "/rows/76/baseline/energy_kwh",
+      "volume_source_file": "sources/q4_pumping_balance/replay_results.json",
+      "volume_source_pointer": "/rows/76/base/pumped_m3",
+      "replay_metadata_pointer": "/meta",
+      "SEC_formula": "original_energy_kwh / posthoc_pumped_m3",
+      "output_file": "baseline_records_84.csv"
+    },
+    {
+      "date": "2020-11-18",
+      "arm": "llm",
+      "original_run_id": "1082948b63b3",
+      "schedule_sha": "d8dc982f6c21d699",
+      "energy_source_file": "sources/results_primary_merged.json",
+      "energy_source_pointer": "/rows/76/arms/llm/selected/energy_kwh",
+      "volume_source_file": "sources/q4_pumping_balance/replay_results.json",
+      "volume_source_pointer": "/rows/76/llm/pumped_m3",
+      "replay_metadata_pointer": "/meta",
+      "SEC_formula": "original_energy_kwh / posthoc_pumped_m3",
+      "output_file": "llm_selected_records_84.csv"
+    },
+    {
+      "date": "2020-12-12",
+      "arm": "baseline",
+      "original_run_id": "1082948b63b3",
+      "schedule_sha": "7da280779e3610c6",
+      "energy_source_file": "sources/results_primary_merged.json",
+      "energy_source_pointer": "/rows/77/baseline/energy_kwh",
+      "volume_source_file": "sources/q4_pumping_balance/replay_results.json",
+      "volume_source_pointer": "/rows/77/base/pumped_m3",
+      "replay_metadata_pointer": "/meta",
+      "SEC_formula": "original_energy_kwh / posthoc_pumped_m3",
+      "output_file": "baseline_records_84.csv"
+    },
+    {
+      "date": "2020-12-12",
+      "arm": "llm",
+      "original_run_id": "1082948b63b3",
+      "schedule_sha": "41a04068c4f7c5dc",
+      "energy_source_file": "sources/results_primary_merged.json",
+      "energy_source_pointer": "/rows/77/arms/llm/selected/energy_kwh",
+      "volume_source_file": "sources/q4_pumping_balance/replay_results.json",
+      "volume_source_pointer": "/rows/77/llm/pumped_m3",
+      "replay_metadata_pointer": "/meta",
+      "SEC_formula": "original_energy_kwh / posthoc_pumped_m3",
+      "output_file": "llm_selected_records_84.csv"
+    },
+    {
+      "date": "2020-12-13",
+      "arm": "baseline",
+      "original_run_id": "1082948b63b3",
+      "schedule_sha": "2d4991ef41346429",
+      "energy_source_file": "sources/results_primary_merged.json",
+      "energy_source_pointer": "/rows/78/baseline/energy_kwh",
+      "volume_source_file": "sources/q4_pumping_balance/replay_results.json",
+      "volume_source_pointer": "/rows/78/base/pumped_m3",
+      "replay_metadata_pointer": "/meta",
+      "SEC_formula": "original_energy_kwh / posthoc_pumped_m3",
+      "output_file": "baseline_records_84.csv"
+    },
+    {
+      "date": "2020-12-13",
+      "arm": "llm",
+      "original_run_id": "1082948b63b3",
+      "schedule_sha": "be78032a71c6a99a",
+      "energy_source_file": "sources/results_primary_merged.json",
+      "energy_source_pointer": "/rows/78/arms/llm/selected/energy_kwh",
+      "volume_source_file": "sources/q4_pumping_balance/replay_results.json",
+      "volume_source_pointer": "/rows/78/llm/pumped_m3",
+      "replay_metadata_pointer": "/meta",
+      "SEC_formula": "original_energy_kwh / posthoc_pumped_m3",
+      "output_file": "llm_selected_records_84.csv"
+    },
+    {
+      "date": "2020-12-14",
+      "arm": "baseline",
+      "original_run_id": "1082948b63b3",
+      "schedule_sha": "19859c80574a7d7a",
+      "energy_source_file": "sources/results_primary_merged.json",
+      "energy_source_pointer": "/rows/79/baseline/energy_kwh",
+      "volume_source_file": "sources/q4_pumping_balance/replay_results.json",
+      "volume_source_pointer": "/rows/79/base/pumped_m3",
+      "replay_metadata_pointer": "/meta",
+      "SEC_formula": "original_energy_kwh / posthoc_pumped_m3",
+      "output_file": "baseline_records_84.csv"
+    },
+    {
+      "date": "2020-12-14",
+      "arm": "llm",
+      "original_run_id": "1082948b63b3",
+      "schedule_sha": "bb2dd4e45f2ce5c0",
+      "energy_source_file": "sources/results_primary_merged.json",
+      "energy_source_pointer": "/rows/79/arms/llm/selected/energy_kwh",
+      "volume_source_file": "sources/q4_pumping_balance/replay_results.json",
+      "volume_source_pointer": "/rows/79/llm/pumped_m3",
+      "replay_metadata_pointer": "/meta",
+      "SEC_formula": "original_energy_kwh / posthoc_pumped_m3",
+      "output_file": "llm_selected_records_84.csv"
+    },
+    {
+      "date": "2020-12-15",
+      "arm": "baseline",
+      "original_run_id": "1082948b63b3",
+      "schedule_sha": "a71ba7aabc24fbf0",
+      "energy_source_file": "sources/results_primary_merged.json",
+      "energy_source_pointer": "/rows/80/baseline/energy_kwh",
+      "volume_source_file": "sources/q4_pumping_balance/replay_results.json",
+      "volume_source_pointer": "/rows/80/base/pumped_m3",
+      "replay_metadata_pointer": "/meta",
+      "SEC_formula": "original_energy_kwh / posthoc_pumped_m3",
+      "output_file": "baseline_records_84.csv"
+    },
+    {
+      "date": "2020-12-15",
+      "arm": "llm",
+      "original_run_id": "1082948b63b3",
+      "schedule_sha": "e2e3842807f66d4c",
+      "energy_source_file": "sources/results_primary_merged.json",
+      "energy_source_pointer": "/rows/80/arms/llm/selected/energy_kwh",
+      "volume_source_file": "sources/q4_pumping_balance/replay_results.json",
+      "volume_source_pointer": "/rows/80/llm/pumped_m3",
+      "replay_metadata_pointer": "/meta",
+      "SEC_formula": "original_energy_kwh / posthoc_pumped_m3",
+      "output_file": "llm_selected_records_84.csv"
+    },
+    {
+      "date": "2020-12-16",
+      "arm": "baseline",
+      "original_run_id": "1082948b63b3",
+      "schedule_sha": "94dc4fdc450ac20a",
+      "energy_source_file": "sources/results_primary_merged.json",
+      "energy_source_pointer": "/rows/81/baseline/energy_kwh",
+      "volume_source_file": "sources/q4_pumping_balance/replay_results.json",
+      "volume_source_pointer": "/rows/81/base/pumped_m3",
+      "replay_metadata_pointer": "/meta",
+      "SEC_formula": "original_energy_kwh / posthoc_pumped_m3",
+      "output_file": "baseline_records_84.csv"
+    },
+    {
+      "date": "2020-12-16",
+      "arm": "llm",
+      "original_run_id": "1082948b63b3",
+      "schedule_sha": "a8c335aa33a5a224",
+      "energy_source_file": "sources/results_primary_merged.json",
+      "energy_source_pointer": "/rows/81/arms/llm/selected/energy_kwh",
+      "volume_source_file": "sources/q4_pumping_balance/replay_results.json",
+      "volume_source_pointer": "/rows/81/llm/pumped_m3",
+      "replay_metadata_pointer": "/meta",
+      "SEC_formula": "original_energy_kwh / posthoc_pumped_m3",
+      "output_file": "llm_selected_records_84.csv"
+    },
+    {
+      "date": "2020-12-17",
+      "arm": "baseline",
+      "original_run_id": "1082948b63b3",
+      "schedule_sha": "9a8197239a96b3c5",
+      "energy_source_file": "sources/results_primary_merged.json",
+      "energy_source_pointer": "/rows/82/baseline/energy_kwh",
+      "volume_source_file": "sources/q4_pumping_balance/replay_results.json",
+      "volume_source_pointer": "/rows/82/base/pumped_m3",
+      "replay_metadata_pointer": "/meta",
+      "SEC_formula": "original_energy_kwh / posthoc_pumped_m3",
+      "output_file": "baseline_records_84.csv"
+    },
+    {
+      "date": "2020-12-17",
+      "arm": "llm",
+      "original_run_id": "1082948b63b3",
+      "schedule_sha": "14ad3e5ca401322e",
+      "energy_source_file": "sources/results_primary_merged.json",
+      "energy_source_pointer": "/rows/82/arms/llm/selected/energy_kwh",
+      "volume_source_file": "sources/q4_pumping_balance/replay_results.json",
+      "volume_source_pointer": "/rows/82/llm/pumped_m3",
+      "replay_metadata_pointer": "/meta",
+      "SEC_formula": "original_energy_kwh / posthoc_pumped_m3",
+      "output_file": "llm_selected_records_84.csv"
+    },
+    {
+      "date": "2020-12-18",
+      "arm": "baseline",
+      "original_run_id": "1082948b63b3",
+      "schedule_sha": "e6eb46c050659c2d",
+      "energy_source_file": "sources/results_primary_merged.json",
+      "energy_source_pointer": "/rows/83/baseline/energy_kwh",
+      "volume_source_file": "sources/q4_pumping_balance/replay_results.json",
+      "volume_source_pointer": "/rows/83/base/pumped_m3",
+      "replay_metadata_pointer": "/meta",
+      "SEC_formula": "original_energy_kwh / posthoc_pumped_m3",
+      "output_file": "baseline_records_84.csv"
+    },
+    {
+      "date": "2020-12-18",
+      "arm": "llm",
+      "original_run_id": "1082948b63b3",
+      "schedule_sha": "6581580449465a22",
+      "energy_source_file": "sources/results_primary_merged.json",
+      "energy_source_pointer": "/rows/83/arms/llm/selected/energy_kwh",
+      "volume_source_file": "sources/q4_pumping_balance/replay_results.json",
+      "volume_source_pointer": "/rows/83/llm/pumped_m3",
+      "replay_metadata_pointer": "/meta",
+      "SEC_formula": "original_energy_kwh / posthoc_pumped_m3",
+      "output_file": "llm_selected_records_84.csv"
+    }
+  ],
+  "verification_of_full_bundle": {
+    "status": "PASS",
+    "days": 84,
+    "candidates": 543,
+    "baselines": 84,
+    "selections_linked": 168,
+    "call_records": 290,
+    "fragment_rows_exact_match": 84,
+    "schedule_fingerprints_checked": 627,
+    "candidate_volume_missing": 459,
+    "baseline_and_selected_SEC_volume_reconciliations": 168,
+    "frozen_mismatches": 0,
+    "real_api_simulation_model_calls": 0
+  },
+  "submission_emissions": {
+    "emission_factor_kg_CO2eq_per_kwh": 0.4781,
+    "equivalent_g_CO2eq_per_kwh": 478.1,
+    "decision_date": "2026-11-11",
+    "authority": "Explicit user instruction; this records the decision, not independent verification of the factor source.",
+    "formula": "CO2_kg = energy_kwh * 0.4781",
+    "mean_CO2_reduction_kg_per_day": 294.78220874161957,
+    "historical_scope": "Original records, WEC scores and full audit archive remain historical evidence; submission_CO2_kg and DAILY_84.csv use only 0.4781."
+  },
+  "limitations": [
+    "Initial 20-day checkpoint has no retained independent run metadata; run ID is corroborated by call log.",
+    "Q4 hydraulics/volume are posthoc replay, not original run measurements.",
+    "459 candidates have no retained pumped volume/SEC; missing values are not estimated.",
+    "Original historical tariff/costs preserved; this is not a 2019 tariff experiment.",
+    "This is a data/code evidence bundle, not a portable execution environment or proof of out-of-time evaluation."
+  ]
+}
